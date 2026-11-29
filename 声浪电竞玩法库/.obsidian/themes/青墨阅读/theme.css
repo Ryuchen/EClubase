@@ -1,0 +1,343 @@
+/* 青墨阅读 · 桌面/分栏共用同一套文档排印。无远程资源。 */
+body.theme-dark {
+  color-scheme: dark;
+  --qm-paper:#181c20; --qm-rail:#111518; --qm-raised:#20262b; --qm-alt:#1c2226;
+  --qm-rule:#364148; --qm-rule-soft:#2c343a; --qm-ink:#e4e8e9; --qm-head:#f3f6f5;
+  --qm-secondary:#b1bec3; --qm-quiet:#96a5ad; --qm-key:#88d5c2; --qm-key-hover:#b4f0df;
+  --qm-tint:#203532; --qm-tab:#263b38; --qm-warm:#ecc38a;
+  --qm-th:#293b3c; --qm-th-text:#dcf1e9; --qm-hover:#263137;
+  --text-on-accent:#102820; --text-highlight-bg:#584a29; --text-selection:rgba(101,177,158,.32);
+  --qm-xa:#e9be87; --qm-sl:#9ccbf0;
+  --qm-row-label:#263034; --qm-rule-callout:#e8be7c; --qm-evidence:#a8c4df;
+}
+body.theme-light {
+  color-scheme:light;
+  --qm-paper:#fdfefd; --qm-rail:#f1f4f3; --qm-raised:#f2f6f4; --qm-alt:#f6f8f7;
+  --qm-rule:#c2ceca; --qm-rule-soft:#dbe2df; --qm-ink:#273432; --qm-head:#182522;
+  --qm-secondary:#475953; --qm-quiet:#586a65; --qm-key:#176553; --qm-key-hover:#0a4a3b;
+  --qm-tint:#e0f0e9; --qm-tab:#dcebe4; --qm-warm:#744b17;
+  --qm-th:#e2ede8; --qm-th-text:#244438; --qm-hover:#ebf2ee;
+  --text-on-accent:white; --text-highlight-bg:#f5e2aa; --text-selection:rgba(55,142,117,.23);
+  --qm-xa:#795224; --qm-sl:#245a83;
+  --qm-row-label:#eaf0ee; --qm-rule-callout:#7a4b16; --qm-evidence:#315677;
+}
+body:is(.theme-light,.theme-dark) {
+  --background-primary:var(--qm-paper); --background-primary-alt:var(--qm-alt);
+  --background-secondary:var(--qm-rail); --background-secondary-alt:var(--qm-rail);
+  --background-modifier-border:var(--qm-rule-soft); --background-modifier-border-hover:var(--qm-rule);
+  --background-modifier-border-focus:var(--qm-key); --background-modifier-hover:var(--qm-hover);
+  --background-modifier-form-field:var(--qm-raised); --interactive-normal:var(--qm-raised);
+  --interactive-hover:var(--qm-hover); --interactive-accent:var(--qm-key); --interactive-accent-hover:var(--qm-key-hover);
+  --text-normal:var(--qm-ink); --text-muted:var(--qm-secondary); --text-faint:var(--qm-quiet);
+  --text-accent:var(--qm-key); --text-accent-hover:var(--qm-key-hover);
+  --link-color:var(--qm-key); --link-color-hover:var(--qm-key-hover);
+  --link-external-color:var(--qm-key); --link-external-color-hover:var(--qm-key-hover);
+  --link-unresolved-color:var(--qm-warm); --link-unresolved-opacity:1;
+  --bold-color:var(--qm-head); --italic-color:var(--qm-secondary); --text-warning:var(--qm-warm);
+  --tab-background-active:var(--qm-paper); --titlebar-background:var(--qm-rail); --titlebar-background-focused:var(--qm-rail);
+  --icon-color:var(--qm-quiet); --icon-color-hover:var(--qm-head);
+  --nav-item-color:var(--qm-secondary); --nav-item-color-active:var(--qm-head);
+  --nav-item-background-active:var(--qm-tab); --nav-item-background-hover:var(--qm-hover);
+  --nav-item-size:14px; --nav-item-padding:5px 8px; --nav-item-weight-active:600;
+  --indentation-guide-color:var(--qm-rule-soft); --nav-indentation-guide-color:var(--qm-rule-soft);
+  --file-line-width:1320px; --file-margins:28px clamp(18px,2.6vw,44px) 64px;
+  --line-height-normal:1.78; --line-height-tight:1.4; --p-spacing:.85em; --heading-spacing:1.4em;
+  --h1-size:1.94em; --h2-size:1.39em; --h3-size:1.18em; --h4-size:1.04em;
+  --h5-size:1em; --h6-size:1em; --h1-weight:700; --h2-weight:660; --h3-weight:640;
+  --h4-weight:620; --h1-line-height:1.3; --h2-line-height:1.4; --h3-line-height:1.5;
+  --h1-color:var(--qm-head); --h2-color:var(--qm-head); --h3-color:var(--qm-key);
+  --h4-color:var(--qm-head); --h5-color:var(--qm-secondary); --h6-color:var(--qm-secondary);
+  --inline-title-size:var(--h1-size); --inline-title-line-height:1.3;
+  --blockquote-border-thickness:2px; --blockquote-border-color:var(--qm-rule);
+  --blockquote-color:var(--qm-secondary); --blockquote-font-style:normal;
+  --code-background:var(--qm-raised); --code-normal:var(--qm-ink); --list-indent:1.65em;
+  --list-spacing:.22em; --table-text-size:.94em; --table-line-height:1.52;
+  --table-border-color:var(--qm-rule); --table-border-width:1px;
+  --table-header-background:var(--qm-th); --table-header-color:var(--qm-th-text);
+  --table-header-weight:650; --table-row-alt-background:var(--qm-alt);
+  --table-column-alt-background:transparent; --table-cell-padding:9px 13px;
+}
+.workspace-leaf-content[data-type="markdown"] > .view-content {container:qm-pane / inline-size;}
+.markdown-preview-view.markdown-rendered {
+  padding:var(--file-margins); overflow-x:hidden; font-family:var(--font-text); line-height:var(--line-height-normal);
+}
+.markdown-preview-view.is-readable-line-width .markdown-preview-sizer,
+.markdown-preview-view .markdown-preview-sizer {
+  box-sizing:border-box; width:100%; max-width:var(--file-line-width); margin-inline:auto;
+}
+.markdown-rendered :is(h1,h2,h3,h4,h5,h6) {letter-spacing:0; text-wrap:pretty;}
+.markdown-rendered h1 {margin-block:.35em .5em;}
+.markdown-rendered h2 {border-bottom:1px solid var(--qm-rule); padding-bottom:.32em; margin-block:1.35em .48em;}
+.markdown-rendered h3 {margin-block:1.12em .36em;}
+.markdown-rendered h4 {margin-block:.95em .3em;}
+.markdown-rendered :is(p,li,blockquote) {overflow-wrap:anywhere;}
+.markdown-rendered :is(ul,ol) {margin-block:.4em .9em;}
+.markdown-rendered li::marker {color:var(--qm-quiet);}
+.markdown-rendered :is(a,.internal-link),.cm-s-obsidian :is(.cm-link,.cm-hmd-internal-link) {
+  text-decoration-thickness:1px; text-underline-offset:.21em;
+  text-decoration-color:color-mix(in srgb,var(--link-color) 55%,transparent);
+}
+.markdown-rendered a:hover {text-decoration-color:currentColor;}
+.markdown-rendered :is(.internal-link.is-unresolved,a:focus-visible) {text-decoration-style:dashed;}
+.markdown-rendered :is(code,table),.cm-table-widget {font-variant-numeric:tabular-nums;}
+.markdown-rendered :is(.callout,blockquote) {border-radius:5px;}
+.markdown-rendered .callout:not([data-callout="club-directory"]) {
+  padding:12px 16px; margin-block:.7em 1.05em; border:1px solid rgba(var(--callout-color),.38);
+  background:color-mix(in srgb,rgb(var(--callout-color)) 8%,var(--qm-paper));
+}
+.markdown-rendered .callout-title {line-height:1.5;}
+.markdown-rendered .callout-content>:last-child {margin-bottom:0;}
+.markdown-rendered .image-embed img {max-width:100%;height:auto;filter:none;opacity:1;}
+.markdown-rendered .markdown-embed {border-inline-start:2px solid var(--qm-rule);padding-inline:1em .3em;}
+.nav-folder-title {font-weight:580;}
+.nav-file-title.is-active {box-shadow:inset 2px 0 var(--qm-key);}
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {color:var(--qm-head);}
+.view-header-title {font-weight:600;}
+
+/* A wide sheet for exhibits, a shorter return sweep for continuous Chinese prose. */
+@container qm-pane (min-width:1080px) {
+  .markdown-preview-view:not(.club-home) .markdown-preview-sizer > :is(.el-p,.el-ul,.el-ol) {
+    max-inline-size:62em;
+  }
+}
+.markdown-preview-view:not(.club-home) :is(h1,h2,h3) {
+  text-wrap:balance; scroll-margin-block-start:1em;
+}
+.markdown-preview-view:not(.club-home) .el-h2 > h2 {
+  border-bottom:0; padding:0 0 0 .60em; border-inline-start:3px solid var(--qm-key);
+  margin-block:1.65em .65em; color:var(--qm-head);
+}
+.markdown-preview-view:not(.club-home) .el-h3 > h3 {
+  color:var(--qm-head); margin-block:1.32em .40em;
+}
+.markdown-preview-view:not(.club-home) .el-h4 > h4 {color:var(--qm-key);font-weight:620;}
+.workspace-tab-header-container .workspace-tab-header.is-active .workspace-tab-header-inner {
+  box-shadow:inset 0 -2px var(--qm-key);
+}
+.workspace-leaf-content[data-type="outline"] .tree-item-self {
+  min-height:30px; line-height:1.48; align-items:center;
+}
+.workspace-leaf-content[data-type="outline"] .tree-item-inner {
+  overflow-wrap:anywhere; white-space:normal;
+}
+.workspace-leaf-content[data-type="outline"] .tree-item-self.mod-collapsible {color:var(--qm-head);font-weight:630;}
+.workspace-leaf-content[data-type="outline"] .tree-item-self:is(.is-active,.has-focus,:focus-visible) {
+  color:var(--qm-head);background:var(--qm-tab);box-shadow:inset 2px 0 var(--qm-key);
+}
+
+/* Original evidence is a native disclosure. Its whole title row retains the Obsidian click action. */
+.markdown-preview-view .callout[data-callout="example"].is-collapsible {
+  border:1px solid var(--qm-rule);background:var(--qm-alt);padding:0;border-radius:6px;
+}
+.markdown-preview-view .callout[data-callout="example"].is-collapsible > .callout-title {
+  align-items:center;gap:10px;min-block-size:44px;padding:8px 13px;cursor:pointer;
+  color:var(--qm-evidence);font-weight:600;
+}
+.markdown-preview-view .callout[data-callout="example"].is-collapsible .callout-fold {
+  margin-inline-start:auto;align-self:center;color:var(--qm-evidence);
+}
+.markdown-preview-view .callout[data-callout="example"].is-collapsible:not(.is-collapsed) > .callout-content {
+  padding:10px 13px;border-top:1px solid var(--qm-rule-soft);
+}
+.markdown-preview-view .callout[data-callout="warning"] .callout-title {color:var(--qm-rule-callout);}
+@media (hover:hover) {
+  .markdown-preview-view .callout[data-callout="example"].is-collapsible > .callout-title:hover {background:var(--qm-hover);}
+}
+
+/* Compact, still native and editable. Only the four curated landing pages omit front matter in reading view. */
+.markdown-preview-view .metadata-container:not(.is-collapsed) .metadata-properties {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr)); gap:3px 16px;
+}
+.markdown-preview-view .metadata-container {margin:.1em 0 1.15em; padding-bottom:.6em; border-bottom:1px solid var(--qm-rule-soft);}
+.markdown-preview-view .metadata-properties-heading {color:var(--qm-quiet);font-size:13px;font-weight:500;}
+.markdown-preview-view .metadata-property {min-width:0;}
+.markdown-preview-view .metadata-property-key {width:clamp(80px,42%,132px);flex-shrink:0;}
+.markdown-preview-view .metadata-property-value {min-width:0;}
+.markdown-preview-view .metadata-property-key-input,.markdown-preview-view .metadata-property-value {font-size:13px;}
+
+/* Scope the horizontal scroll to one region. Width is shared by the cells before falling back to scroll.
+   !important on alignment also overrides Markdown alignment hints, as requested; cell data stays untouched. */
+.markdown-preview-view :is(.el-table,.table-wrapper),.markdown-source-view .cm-table-widget .table-wrapper {
+  width:100%; max-width:100%; min-width:0; overflow-x:auto; overscroll-behavior-x:contain;
+}
+.markdown-preview-view .el-table {margin-block:.5em 1.15em;}
+.markdown-preview-view table,.markdown-source-view .cm-table-widget table {
+  display:table; width:100%; max-width:none; table-layout:auto; border-collapse:collapse; margin:0;
+  font-size:var(--table-text-size); line-height:var(--table-line-height);
+}
+.markdown-rendered table :is(th,td),.markdown-source-view .cm-table-widget table :is(th,td) {
+  min-width:3.7em; max-width:none; white-space:normal !important; overflow-wrap:normal; word-break:normal;
+  vertical-align:middle !important; padding:var(--table-cell-padding);
+  border:1px solid var(--qm-rule); line-height:var(--table-line-height);
+}
+.markdown-rendered table th,.markdown-source-view .cm-table-widget table th {
+  text-align:center !important;color:var(--qm-th-text);background:var(--qm-th);font-weight:650;
+}
+.markdown-rendered table td,.markdown-source-view .cm-table-widget table td {text-align:center !important;}
+.markdown-rendered table :is(td,th)>:is(p,div):not(.cm-editor) {text-align:inherit;white-space:normal;margin-block:0;}
+.markdown-rendered table :is(td,th) :is(a,code) {white-space:normal;overflow-wrap:anywhere;}
+.markdown-rendered table tbody tr:nth-child(even) td {background:var(--qm-alt);}
+@media (hover:hover) {.markdown-preview-view table tbody tr:hover td {background:var(--qm-hover);}}
+.markdown-preview-view table:has(thead th:nth-child(6)) :is(td,th) {min-width:4.35em;padding-inline:9px;}
+.markdown-preview-view table:has(thead th:nth-child(6)) tr>:first-child {min-width:6.1em;}
+.markdown-preview-view table:has(thead th:nth-child(2):last-child) tr>:first-child {width:27%;}
+
+/* Only long multi-column comparisons become a scroll area. Ordinary price lists follow the note. */
+@media screen {
+  .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) {
+    --qm-label-fill:var(--qm-row-label);
+    border:1px solid var(--qm-rule);border-radius:6px;
+    scrollbar-color:var(--qm-quiet) var(--qm-alt);
+  }
+  .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) > table {
+    border-collapse:separate;border-spacing:0;
+  }
+  .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) :is(th,td) {
+    border-width:0 1px 1px 0;
+  }
+  .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) tr > :first-child {
+    position:sticky;inset-inline-start:0;z-index:1;
+    box-shadow:inset -1px 0 var(--qm-rule);
+  }
+  .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) tbody tr > td:first-child {
+    background:var(--qm-label-fill);color:var(--qm-head);font-weight:600;
+  }
+}
+@media screen and (min-height:620px) {
+  @container qm-pane (min-width:780px) {
+    .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) {
+      max-block-size:min(68vh,44rem);
+      overflow:auto;scroll-padding-block-start:4em;
+    }
+    .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) thead th {
+      position:sticky;inset-block-start:0;z-index:2;background:var(--qm-th);
+      box-shadow:inset 0 -2px var(--qm-rule);
+    }
+    .markdown-preview-view .el-table:has(> table > thead th:nth-child(5)):has(> table > tbody > tr:nth-child(10)) thead th:first-child {z-index:3;}
+  }
+}
+
+/* Landing pages: a masthead, direct task entries and a compact secondary directory. */
+.club-home {--qm-home:var(--qm-key);}
+.club-home.qm-xa {--qm-home:var(--qm-xa);}
+.club-home.qm-sl {--qm-home:var(--qm-sl);}
+.club-home.markdown-preview-view .mod-header .metadata-container {display:none;}
+.club-home.markdown-preview-view .el-h1 {
+  border-top:3px solid var(--qm-home); padding-top:1.15em; margin-top:.35em;
+}
+.club-home.markdown-preview-view .el-h1 h1 {font-size:2.25em;letter-spacing:.006em;margin:0 0 .18em;}
+.club-home.markdown-preview-view .el-h1 + .el-p p {color:var(--qm-secondary);margin:0 0 1.25em;}
+.club-home.markdown-preview-view h2 {font-size:1.19em; margin-block:1.2em .55em; padding-bottom:.3em;}
+.club-home.markdown-preview-view .el-ul > ul,.markdown-rendered .callout[data-callout="club-directory"] ul {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));
+  padding:0; margin:.25em 0 .85em; gap:0 18px; list-style:none;
+}
+.club-home.markdown-preview-view .el-ul>ul>li {padding:.44em 0; border-bottom:1px solid var(--qm-rule-soft); margin:0;}
+.club-home.markdown-preview-view .el-ul>ul>li>.list-bullet,.markdown-rendered .callout[data-callout="club-directory"] .list-bullet {display:none;}
+.markdown-rendered .callout[data-callout="club-directory"] {
+  background:none; border:0; box-shadow:none; padding:0; margin:.3em 0 1em; overflow:visible;
+}
+.markdown-rendered .callout[data-callout="club-directory"]>.callout-title {display:none;}
+.markdown-rendered .callout[data-callout="club-directory"] .callout-content {padding:0;overflow:visible;}
+.markdown-rendered .callout[data-callout="club-directory"] ul {
+  gap:10px; grid-template-columns:repeat(3,minmax(0,1fr)); margin:0;
+}
+.markdown-rendered .callout[data-callout="club-directory"] li {
+  position:relative; padding:13px 16px 14px; margin:0; border:1px solid var(--qm-rule);
+  border-radius:6px; background:var(--qm-raised); color:var(--qm-secondary); font-size:.84em; line-height:1.58;
+}
+.markdown-rendered .callout[data-callout="club-directory"] li a {
+  display:inline-block; margin-bottom:.18em; color:var(--qm-home,var(--qm-key));
+  text-decoration:none; font-size:1.17em; font-weight:640;
+}
+.markdown-rendered .callout[data-callout="club-directory"] li a::after {content:"";position:absolute;inset:0;}
+.markdown-rendered .callout[data-callout="club-directory"] li:is(:hover,:focus-within) {border-color:var(--qm-home,var(--qm-key));background:var(--qm-hover);}
+.club-home.markdown-preview-view .el-h1 {
+  border-top:0;border-inline-start:3px solid var(--qm-home);padding:.58em 1em .18em;margin-block:0;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--qm-home) 9%,var(--qm-paper)),var(--qm-paper) 90%);
+}
+.club-home.markdown-preview-view .el-h1:has(+ .el-p) + .el-p {
+  border-inline-start:3px solid var(--qm-home);padding:.1em 1em .78em;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--qm-home) 9%,var(--qm-paper)),var(--qm-paper) 90%);
+}
+.club-home.markdown-preview-view .el-h1 + .el-p p {margin:0;}
+.club-home.markdown-preview-view .el-ul > ul > li:has(> a:only-of-type) {padding:0;}
+.club-home.markdown-preview-view .el-ul > ul > li > a:only-of-type {
+  display:flex;align-items:center;min-block-size:44px;line-height:1.5;padding:6px 8px;
+}
+.club-home.markdown-preview-view .el-ul > ul > li > a:only-of-type:focus-visible {
+  outline:2px solid var(--qm-home);outline-offset:-2px;background:var(--qm-tint);
+}
+.markdown-rendered .callout[data-callout="club-directory"] li:has(a:focus-visible) {
+  outline:2px solid var(--qm-home,var(--qm-key));outline-offset:-2px;
+}
+.club-home .callout[data-callout="club-directory"] li:has(a:focus-visible) a:focus-visible {
+  /* The enclosing card already draws the keyboard focus ring. */
+  outline:0;box-shadow:none;
+}
+.club-home.markdown-preview-view .el-ul > ul > li > a.external-link:only-of-type {
+  padding-inline-end:1.65em;background-position:right .5em center;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .club-home .callout[data-callout="club-directory"] li,
+  .club-home .el-ul > ul > li > a,.callout[data-callout="example"] > .callout-title {
+    transition:background-color .12s ease-out,border-color .12s ease-out;
+  }
+}
+@media (hover:hover) {
+  .club-home.markdown-preview-view .el-ul > ul > li > a:only-of-type:hover {background:var(--qm-alt);}
+}
+:is(a,button,[tabindex]):focus-visible {outline:2px solid var(--qm-key);outline-offset:2px;}
+@container qm-pane (max-width:770px) {
+  .markdown-preview-view {--file-margins:19px 20px 48px;--table-cell-padding:8px 9px;}
+  .markdown-rendered .callout[data-callout="club-directory"] ul {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@container qm-pane (max-width:480px) {
+  .markdown-preview-view {--file-margins:15px 11px 40px;--table-cell-padding:7px 7px;}
+  .club-home.markdown-preview-view .el-h1 h1 {font-size:1.68em;}
+  .markdown-rendered .callout[data-callout="club-directory"] ul {grid-template-columns:1fr;gap:7px;}
+  .markdown-preview-view table:has(thead th:nth-child(6)) :is(th,td) {min-width:3.55em;padding-inline:3px;}
+  .markdown-preview-view table:has(thead th:nth-child(6)) tr>:first-child {min-width:4.8em;}
+  /* Eight-tier grids with short prices can still fit a phone; let the longer row labels wrap. */
+  .markdown-preview-view table:has(thead th:nth-child(8):last-child) :is(th,td) {min-width:2.45em;padding-inline:3px;}
+  .markdown-preview-view table:has(thead th:nth-child(8):last-child) tr>:first-child {min-width:3.25em;}
+}
+@media print {
+  .markdown-preview-view {--file-margins:0;--file-line-width:100%;color:#161616;background:white;}
+  .markdown-preview-view :is(.el-table,.table-wrapper) {overflow:visible;}
+  .markdown-preview-view table :is(th,td) {color:#171717;background:white;}
+  .markdown-rendered :is(h1,h2,h3,h4) {break-after:avoid;color:#111;}
+}
+
+
+/* TABLE-CENTER-20261112 */
+/* All table cells, including Markdown alignment hints and live-preview widgets. */
+body {
+  --table-text-align: center;
+  --table-header-text-align: center;
+}
+body .markdown-rendered table :is(th, td),
+body .markdown-source-view .cm-table-widget table :is(th, td),
+body .bases-view table :is(th, td) {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+body .markdown-rendered table :is(th, td) > :is(p, div),
+body .markdown-source-view .cm-table-widget table :is(th, td) > :is(p, div) {
+  text-align: center !important;
+  text-indent: 0 !important;
+}
+/* Bases uses flex cells rather than HTML table cells. */
+body .bases-table-container :is(.bases-td, .bases-table-cell, .bases-table-header, .bases-table-summary-cell, .summary-content) {
+  text-align: center !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+body .bases-table-container :is(.bases-table-header-name, .metadata-input, .metadata-input-number, .metadata-input-longtext, .metadata-link) {
+  text-align: center !important;
+}
+body .bases-table-container .multi-select-container {
+  justify-content: center !important;
+}
+
+/* /TABLE-CENTER-20261112 */

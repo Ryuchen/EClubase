@@ -1,0 +1,165 @@
+/* club-ui.css — 蓝色科技框架 · 2026-11-10
+ * 只美化 Obsidian 软件界面（侧栏 / 标题栏 / 标签页 / 卡片 / 状态栏）。
+ * 笔记正文保持高可读：不改字号、行宽、背景，也不隐藏属性面板。
+ * 换色只需改下面这一组变量。
+ */
+:root {
+  --club-bg-deep:   #06182f;
+  --club-bg-mid:    #0c2c55;
+  --club-bg-soft:   #143f78;
+  --club-grid:      rgba(125, 190, 255, .055);
+  --club-accent:    #4da3ff;
+  --club-accent-2:  #7cc0ff;
+  --club-wash:      rgba(77, 163, 255, .14);
+  --club-hover:     rgba(77, 163, 255, .22);
+  --club-orange:    #f59a2e;
+  --club-orange-2:  #e2761c;
+  --club-line:      rgba(150, 200, 255, .17);
+  --club-text:      #dceafd;
+  --club-muted:     #8fb2da;
+  --club-radius:    12px;
+  --club-radius-sm: 8px;
+  /* Q 版角色：把图片放进库后改成 url("角色.png")，见文件末尾说明 */
+  --club-mascot:    none;
+}
+
+body {
+  --interactive-accent: var(--club-accent);
+  --interactive-accent-hover: var(--club-accent-2);
+}
+
+/* ── 左侧图标条 ───────────────────────────── */
+.workspace-ribbon,
+.workspace-ribbon.mod-left {
+  background-image:
+    linear-gradient(var(--club-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--club-grid) 1px, transparent 1px),
+    linear-gradient(170deg, var(--club-bg-deep), var(--club-bg-mid));
+  background-size: 24px 24px, 24px 24px, cover;
+  border-right: 1px solid var(--club-line);
+}
+.workspace-ribbon .side-dock-actions button,
+.workspace-ribbon .workspace-ribbon-item { color: var(--club-muted); border-radius: var(--club-radius-sm); }
+.workspace-ribbon .side-dock-actions button:hover { color: #fff; background: var(--club-hover); }
+
+/* ── 左右侧边栏：深蓝渐变 + 网格底纹 ───────── */
+.workspace-sidebar,
+.mod-left-split .workspace-tabs,
+.mod-right-split .workspace-tabs {
+  background-image:
+    linear-gradient(var(--club-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--club-grid) 1px, transparent 1px),
+    linear-gradient(160deg, var(--club-bg-deep) 0%, var(--club-bg-mid) 58%, var(--club-bg-soft) 100%);
+  background-size: 24px 24px, 24px 24px, cover;
+}
+.workspace-sidebar, .workspace-sidebar .nav-header { color: var(--club-text); }
+.workspace-sidebar .nav-header-title { color: var(--club-muted); }
+
+/* ── 文件树：圆角卡片 ─────────────────────── */
+.nav-file, .nav-folder-title, .tree-item-self {
+  border-radius: var(--club-radius-sm);
+  color: var(--club-text);
+  transition: background .14s ease, color .14s ease;
+}
+.nav-file:hover, .nav-folder-title:hover, .tree-item-self:hover,
+.tree-item-self.is-active:hover { background: var(--club-hover); }
+.nav-file.is-active, .nav-file-title.is-active,
+.tree-item-self.is-active { background: var(--club-wash); color: #fff; }
+.nav-file-title, .nav-folder-title-content { color: inherit; }
+.nav-folder-title.is-being-dragged, .nav-file.is-being-dragged { background: var(--club-wash); }
+
+/* ── 窗口标题栏：橙色 ─────────────────────── */
+.titlebar, .titlebar-inner {
+  background: linear-gradient(90deg, var(--club-orange), var(--club-orange-2)) !important;
+  color: #2b1600;
+  border-bottom: 1px solid rgba(0, 0, 0, .12);
+}
+.titlebar-text, .titlebar-button, .titlebar .titlebar-button-container { color: #2b1600; }
+.titlebar-button:hover { background: rgba(255, 255, 255, .22); border-radius: var(--club-radius-sm); }
+
+/* ── 标签栏与标签页 ───────────────────────── */
+.workspace-tab-header-container {
+  background: rgba(6, 24, 47, .88);
+  border-bottom: 1px solid var(--club-line);
+}
+.workspace-tab-header {
+  border-radius: var(--club-radius-sm) var(--club-radius-sm) 0 0;
+  color: var(--club-muted);
+  border: 1px solid transparent;
+  border-bottom: 2px solid transparent;
+}
+.workspace-tab-header:hover { background: var(--club-hover); color: #fff; }
+.workspace-tab-header.is-active,
+.workspace-tab-header.mod-active {
+  background: linear-gradient(180deg, rgba(245, 154, 46, .26), rgba(245, 154, 46, .06));
+  border-bottom-color: var(--club-orange);
+  color: #fff;
+}
+.workspace-tab-header-inner-title { color: inherit; }
+
+/* ── 视图头部 / 状态栏 ────────────────────── */
+.view-header {
+  background: rgba(6, 24, 47, .55);
+  border-bottom: 1px solid var(--club-line);
+}
+.view-header-title, .view-header-icon { color: var(--club-text); }
+.status-bar {
+  background: rgba(6, 24, 47, .92);
+  border-top: 1px solid var(--club-line);
+  color: var(--club-muted);
+  font-variant-numeric: tabular-nums;
+}
+.status-bar-item:hover { color: #fff; }
+
+/* ── 按钮 / 输入 / 弹窗：圆角与品牌蓝 ─────── */
+button.mod-cta, .modal-container button.mod-cta {
+  background: linear-gradient(135deg, var(--club-accent), #2b7fe0);
+  border-radius: var(--club-radius-sm);
+  color: #fff;
+}
+input, select, textarea, .search-input, .prompt-input {
+  border-radius: var(--club-radius-sm);
+  border-color: var(--club-line);
+}
+.modal-container, .popover, .suggestion-container, .menu {
+  border-radius: var(--club-radius);
+  border: 1px solid var(--club-line);
+  box-shadow: 0 12px 40px rgba(2, 12, 28, .35);
+}
+.suggestion-item.is-selected { background: var(--club-wash); border-radius: var(--club-radius-sm); }
+
+/* ── 滚动条 ──────────────────────────────── */
+::-webkit-scrollbar-thumb { background: rgba(77, 163, 255, .34); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(77, 163, 255, .55); }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ── 笔记区轻量呼应（不改字号/行宽/背景） ─── */
+.markdown-preview-view:not(.club-layout-demo) h1::after {
+  content: ""; display: block; width: 64px; height: 4px; margin-top: 12px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--club-orange), #ffd08a);
+}
+.markdown-preview-view:not(.club-layout-demo) :is(.callout, pre, img) {
+  border-radius: var(--club-radius-sm);
+}
+.markdown-preview-view:not(.club-layout-demo) .internal-link { color: #17675c; }
+.markdown-preview-view:not(.club-layout-demo) .internal-link:hover { color: var(--club-orange-2); }
+
+/* ── 小屏减负 ────────────────────────────── */
+@media (max-width: 700px) {
+  .workspace-ribbon, .workspace-sidebar { background-image: linear-gradient(160deg, var(--club-bg-deep), var(--club-bg-mid)); }
+  .titlebar, .titlebar-inner { background: var(--club-orange) !important; }
+}
+
+/* ── Q 版角色（可选） ───────────────────────
+ * 1. 把角色 PNG 放进库的 .obsidian/snippets/ 目录
+ * 2. 把上面 --club-mascot 改成 url("角色.png")
+ * 3. 取消下面这段注释即可在侧边栏底部显示
+ *
+ * .workspace-sidebar::after {
+ *   content: ""; display: block; height: 110px; margin-top: auto;
+ *   background-image: var(--club-mascot);
+ *   background-size: contain; background-repeat: no-repeat; background-position: center bottom;
+ *   opacity: .85; pointer-events: none;
+ * }
+ */

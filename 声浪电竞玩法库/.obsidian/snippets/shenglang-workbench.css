@@ -1,0 +1,240 @@
+/* 声浪工作台。仅作用于带 sl-workbench 的笔记，保留现用主题与业务正文。 */
+.markdown-preview-view.sl-workbench {
+  container: sl-workbench / inline-size;
+  --sl-desk-space-1: 4px;
+  --sl-desk-space-2: 8px;
+  --sl-desk-space-3: 12px;
+  --sl-desk-space-4: 16px;
+  --sl-desk-space-5: 24px;
+  --sl-desk-space-6: 32px;
+  --sl-desk-space-7: 48px;
+  --sl-desk-ink: var(--sl-rule-ink, var(--text-normal));
+  --sl-desk-muted: var(--sl-rule-muted, var(--text-muted));
+  --sl-desk-accent: var(--sl-rule-accent, var(--text-accent));
+  --sl-desk-line: var(--sl-rule-line, var(--background-modifier-border));
+  --sl-desk-fill: var(--sl-rule-fill, var(--background-secondary));
+  --sl-desk-paper: var(--sl-rule-paper, var(--background-primary));
+}
+.markdown-reading-view .sl-workbench .markdown-preview-sizer {
+  max-width: 1280px !important;
+  padding: var(--sl-desk-space-6) var(--sl-desk-space-6) 72px;
+  margin-inline: auto;
+}
+.markdown-reading-view .markdown-rendered.sl-workbench {
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+.markdown-reading-view .sl-workbench h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 var(--sl-desk-space-3);
+}
+.markdown-reading-view .sl-workbench h2 {
+  font-size: 21px;
+  font-weight: 650;
+  margin: var(--sl-desk-space-6) 0 var(--sl-desk-space-3);
+}
+.markdown-reading-view .sl-workbench h3 {
+  font-size: 18px;
+  margin: var(--sl-desk-space-5) 0 var(--sl-desk-space-2);
+}
+.markdown-reading-view .sl-workbench p {
+  margin-block: 0 var(--sl-desk-space-3);
+}
+.markdown-reading-view .sl-workbench .el-h1 + .el-p {
+  color: var(--sl-desk-muted);
+}
+.markdown-reading-view .sl-workbench :is(a.internal-link, a.external-link) {
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  overflow-wrap: anywhere;
+}
+.sl-workbench a:focus-visible,
+.sl-workbench .callout-title:focus-visible {
+  outline: 2px solid var(--sl-desk-accent);
+  outline-offset: 4px;
+}
+.markdown-reading-view .sl-workbench .callout[data-callout^="sl-"] {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: var(--sl-desk-space-4) 0 var(--sl-desk-space-5);
+  box-shadow: none;
+}
+.sl-workbench .callout[data-callout="sl-actions"] {
+  --callout-icon: lucide-arrow-up-right;
+}
+.sl-workbench .callout[data-callout="sl-roles"] {
+  --callout-icon: lucide-users;
+}
+.sl-workbench .callout[data-callout="sl-nav"] {
+  --callout-icon: lucide-panel-top;
+}
+.sl-workbench .callout[data-callout="sl-notice"] {
+  --callout-icon: lucide-circle-alert;
+}
+.markdown-reading-view .sl-workbench .callout[data-callout^="sl-"] > .callout-title {
+  color: var(--sl-desk-ink);
+  background: transparent;
+  font-size: 16px;
+  font-weight: 650;
+  padding: 0;
+  margin-block-end: var(--sl-desk-space-2);
+  gap: var(--sl-desk-space-2);
+}
+.sl-workbench .callout[data-callout^="sl-"] .callout-icon {
+  color: var(--sl-desk-muted);
+}
+.sl-workbench .callout[data-callout^="sl-"] .callout-icon .svg-icon {
+  color: var(--sl-desk-accent);
+}
+.markdown-reading-view .sl-workbench .callout[data-callout^="sl-"] > .callout-content {
+  padding: 0;
+  background: transparent;
+}
+.markdown-reading-view .sl-workbench .callout[data-callout="sl-actions"] {
+  border: 1px solid var(--sl-desk-line);
+  border-radius: 12px;
+  padding: var(--sl-desk-space-4) var(--sl-desk-space-5);
+  background: var(--sl-desk-fill);
+}
+.sl-workbench .callout:is([data-callout="sl-actions"], [data-callout="sl-roles"]) > .callout-content > ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sl-desk-space-3) var(--sl-desk-space-5);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.markdown-reading-view .sl-workbench .callout:is([data-callout="sl-actions"], [data-callout="sl-roles"]) li {
+  min-inline-size: 0;
+  padding: var(--sl-desk-space-1) 0;
+  margin: 0;
+  color: var(--sl-desk-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.sl-workbench .callout[data-callout="sl-actions"] li strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 650;
+}
+.sl-workbench .callout[data-callout="sl-actions"] li > br { display: none; }
+.sl-workbench .callout:is([data-callout="sl-actions"], [data-callout="sl-roles"]) .list-bullet {
+  display: none;
+}
+.sl-workbench .callout[data-callout="sl-actions"] li a {
+  display: inline-block;
+  padding-block: var(--sl-desk-space-1);
+}
+.sl-workbench .callout[data-callout="sl-roles"] li a {
+  display: inline-block;
+  padding-block: var(--sl-desk-space-1);
+  font-size: 17px;
+}
+.markdown-reading-view .sl-workbench .callout[data-callout="sl-nav"] {
+  padding-block: var(--sl-desk-space-3);
+  border-block: 1px solid var(--sl-desk-line);
+}
+.sl-workbench .callout[data-callout="sl-nav"] .callout-content p {
+  line-height: 2;
+}
+.markdown-reading-view .sl-workbench .callout[data-callout="sl-notice"] {
+  border: 1px solid var(--sl-desk-line);
+  border-radius: 12px;
+  padding: var(--sl-desk-space-4);
+  background: var(--sl-desk-fill);
+}
+.markdown-reading-view .sl-workbench .el-table,
+.markdown-reading-view .sl-workbench .block-language-dataview {
+  max-block-size: none;
+  max-inline-size: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  margin: var(--sl-desk-space-3) 0 var(--sl-desk-space-4);
+}
+.markdown-reading-view .sl-workbench table {
+  inline-size: 100%;
+  font-size: 15px;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+  table-layout: auto;
+  margin: 0;
+}
+.markdown-reading-view .sl-workbench :is(td,th),
+.markdown-reading-view .sl-workbench :is(td,th):first-child {
+  min-width: 0;
+  min-inline-size: 0;
+  padding: var(--sl-desk-space-3);
+  text-align: center !important;
+  vertical-align: middle !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: normal;
+}
+.markdown-reading-view .sl-workbench .el-table :is(td,th):first-child {
+  inline-size: 21%;
+}
+.markdown-reading-view .sl-workbench .table-view-table :is(td,th) {
+  position: static;
+  inline-size: auto;
+}
+.markdown-reading-view .sl-workbench .table-view-table th {
+  color: var(--sl-desk-ink);
+  background: var(--sl-desk-fill);
+}
+.sl-workbench .table-view-table .dataview.small-text {
+  color: var(--sl-desk-muted);
+}
+/* 交班记录在阅读视图里保留可直接填写的业务属性。 */
+.markdown-reading-view .sl-workbench:has(.metadata-property[data-property-key="班次"]) .metadata-container {
+  display: block !important;
+  margin: 0 0 var(--sl-desk-space-5);
+  padding: var(--sl-desk-space-4);
+  border: 1px solid var(--sl-desk-line);
+  border-radius: 12px;
+  background: var(--sl-desk-fill);
+}
+.sl-workbench:has(.metadata-property[data-property-key="班次"]) .metadata-property:is([data-property-key="type"], [data-property-key="brand"], [data-property-key="visibility"], [data-property-key="cssclasses"]) {
+  display: none;
+}
+.sl-workbench:has(.metadata-property[data-property-key="班次"]) .metadata-property {
+  min-block-size: 36px;
+}
+.markdown-reading-view .sl-workbench .callout.is-collapsible {
+  margin-block: var(--sl-desk-space-3);
+  border-color: var(--sl-desk-line);
+  background: transparent;
+}
+@container sl-workbench (width < 780px) {
+  .sl-workbench .callout:is([data-callout="sl-actions"], [data-callout="sl-roles"]) > .callout-content > ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container sl-workbench (width < 560px) {
+  .sl-workbench .callout:is([data-callout="sl-actions"], [data-callout="sl-roles"]) > .callout-content > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .markdown-reading-view .sl-workbench .markdown-preview-sizer {
+    padding: var(--sl-desk-space-5) var(--sl-desk-space-4) var(--sl-desk-space-7);
+  }
+  .markdown-reading-view .sl-workbench h1 { font-size: 26px; }
+  .markdown-reading-view .sl-workbench .callout[data-callout="sl-actions"] {
+    padding: var(--sl-desk-space-4);
+  }
+  .markdown-reading-view .sl-workbench :is(.el-table,.block-language-dataview) table:has(thead th:nth-child(3)) {
+    min-inline-size: 32em;
+  }
+  .markdown-reading-view .sl-workbench :is(.el-table,.block-language-dataview) table:has(thead th:nth-child(5)) {
+    min-inline-size: 40em;
+  }
+}
+@media print {
+  .markdown-reading-view .sl-workbench .markdown-preview-sizer {
+    max-width: none !important;
+    padding: 0;
+  }
+  .markdown-reading-view .sl-workbench table { min-inline-size: 0; }
+  .sl-workbench .callout { break-inside: avoid; }
+}

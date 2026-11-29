@@ -1,0 +1,7 @@
+{
+  "name": "荧光手记",
+  "version": "1.0.0",
+  "minAppVersion": "1.6.0",
+  "author": "俱乐部知识库",
+  "modes": ["dark", "light"]
+}

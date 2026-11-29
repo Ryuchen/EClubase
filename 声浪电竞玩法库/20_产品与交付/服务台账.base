@@ -1,0 +1,32 @@
+filters:
+  and:
+    - type == "service-manual"
+properties:
+  file.name:
+    displayName: 服务手册
+  category:
+    displayName: 分类
+  subcategory:
+    displayName: 护航类型
+  platforms:
+    displayName: 平台登记
+  status:
+    displayName: 原记录状态
+  scope_status:
+    displayName: 范围核对
+  source_checked:
+    displayName: 业务核对日
+views:
+  - type: table
+    name: 全部服务与状态
+    order:
+      - file.name
+      - category
+      - subcategory
+      - platforms
+      - status
+      - scope_status
+      - source_checked
+    sort:
+      - property: 目录顺序
+        direction: ASC

@@ -1,0 +1,9 @@
+{
+  "id": "club-shared-base-sync",
+  "name": "俱乐部共享基础库同步",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "仅从共享源库读取已确认的共同规则和模板，核验并恢复本库引用副本。",
+  "author": "俱乐部玩法",
+  "isDesktopOnly": true
+}

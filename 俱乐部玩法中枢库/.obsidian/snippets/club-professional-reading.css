@@ -1,0 +1,272 @@
+/* 俱乐部知识库 · 专业阅读 · 2026-11-11
+ * Complements Obsidian / Minimal. No plugins, remote fonts, content hiding,
+ * image dimming, animations, or changes to editor interactions.
+ */
+body {
+  --font-text: "MiSans", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --font-interface: "MiSans", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --font-text-size: 17px;
+  --line-height-normal: 1.85;
+  --line-height-tight: 1.4;
+  --file-line-width: 42em;
+  --file-margins: 28px 32px 64px;
+  --p-spacing: 1em;
+  --heading-spacing: 1.8em;
+  --h1-size: 1.8em;
+  --h2-size: 1.35em;
+  --h3-size: 1.12em;
+  --h4-size: 1em;
+  --h5-size: 1em;
+  --h6-size: 1em;
+  --h1-weight: 650;
+  --h2-weight: 650;
+  --h3-weight: 600;
+  --h4-weight: 600;
+  --h5-weight: 600;
+  --h6-weight: 600;
+  --h1-line-height: 1.35;
+  --h2-line-height: 1.45;
+  --h3-line-height: 1.5;
+  --inline-title-size: 1.8em;
+  --inline-title-weight: 650;
+  --inline-title-line-height: 1.35;
+  --link-decoration: underline;
+  --link-decoration-hover: underline;
+  --link-external-decoration: underline;
+  --table-text-size: 0.94em;
+  --table-header-weight: 600;
+  --table-cell-padding: 10px 12px;
+  --callout-border-width: 1px;
+  --callout-radius: 6px;
+  --blockquote-border-thickness: 1px;
+  --blockquote-font-style: normal;
+  --list-indent: 1.65em;
+  --list-spacing: 0.35em;
+  --metadata-label-font-size: 13px;
+  --metadata-input-font-size: 13px;
+  --nav-item-size: 14px;
+  --nav-item-padding: 5px 8px;
+  --tab-font-size: 13px;
+  --caret-color: var(--text-normal);
+}
+
+body.theme-dark {
+  color-scheme: dark;
+  --background-primary: #171a1f;
+  --background-primary-alt: #1c2026;
+  --background-secondary: #111419;
+  --background-secondary-alt: #15181d;
+  --background-modifier-border: #3a424e;
+  --background-modifier-border-hover: #626e7f;
+  --background-modifier-border-focus: #91baf0;
+  --background-modifier-hover: #252d38;
+  --background-modifier-active-hover: #2c3d55;
+  --background-modifier-form-field: #1c2026;
+  --background-modifier-cover: rgba(0, 0, 0, 0.55);
+  --text-normal: #dee3e9;
+  --text-muted: #a5aebb;
+  --text-faint: #969fad;
+  --text-accent: #91baf0;
+  --text-accent-hover: #b8d5fc;
+  --text-on-accent: #121922;
+  --text-selection: rgba(111, 160, 221, 0.3);
+  --text-highlight-bg: #51452b;
+  --text-error: #ffb5b5;
+  --text-success: #a6d9ba;
+  --text-warning: #e6bc70;
+  --link-color: #91baf0;
+  --link-color-hover: #b8d5fc;
+  --link-external-color: #91baf0;
+  --link-external-color-hover: #b8d5fc;
+  --link-unresolved-color: #e6bc70;
+  --link-unresolved-opacity: 1;
+  --interactive-normal: #242a33;
+  --interactive-hover: #303947;
+  --interactive-accent: #91baf0;
+  --interactive-accent-hover: #b8d5fc;
+  --interactive-success: #a6d9ba;
+  --code-background: #202630;
+  --code-normal: #dee3e9;
+  --table-header-background: #252d38;
+  --table-header-background-hover: #2b3542;
+  --table-row-alt-background: #1c2026;
+  --table-row-background-hover: #252d38;
+  --table-border-color: #3a424e;
+  --table-header-color: #eef2f7;
+  --h1-color: #eef2f7;
+  --h2-color: #eef2f7;
+  --h3-color: #dee3e9;
+  --h4-color: #dee3e9;
+  --h5-color: #dee3e9;
+  --h6-color: #dee3e9;
+  --bold-color: #eef2f7;
+  --italic-color: #c7cfd9;
+  --blockquote-color: #c7cfd9;
+  --blockquote-border-color: #626e7f;
+  --nav-item-color: #b5becb;
+  --nav-item-color-hover: #eef2f7;
+  --nav-item-color-active: #eef2f7;
+  --nav-item-background-active: #28384c;
+  --nav-collapse-icon-color: #969fad;
+  --icon-color: #a5aebb;
+  --icon-color-hover: #eef2f7;
+  --icon-color-focused: #b8d5fc;
+  --scrollbar-thumb-bg: rgba(165, 174, 187, 0.3);
+  --scrollbar-active-thumb-bg: rgba(165, 174, 187, 0.5);
+}
+
+body.theme-light {
+  color-scheme: light;
+  --background-primary: #fcfcfd;
+  --background-primary-alt: #f3f5f7;
+  --background-secondary: #eff1f4;
+  --background-secondary-alt: #e9edf1;
+  --background-modifier-border: #c6cdd6;
+  --background-modifier-border-hover: #7a8797;
+  --background-modifier-border-focus: #285f9f;
+  --text-normal: #252b34;
+  --text-muted: #566171;
+  --text-faint: #626d7c;
+  --text-accent: #285f9f;
+  --text-accent-hover: #174a87;
+  --link-color: #285f9f;
+  --link-color-hover: #174a87;
+  --link-external-color: #285f9f;
+  --link-external-color-hover: #174a87;
+  --link-unresolved-color: #8b5800;
+  --link-unresolved-opacity: 1;
+  --interactive-accent: #285f9f;
+  --interactive-accent-hover: #174a87;
+  --text-on-accent: #ffffff;
+  --code-background: #edf0f4;
+  --table-header-background: #e8edf3;
+  --table-header-background-hover: #dfe7f0;
+  --table-row-alt-background: #f3f5f7;
+  --table-border-color: #c6cdd6;
+  --table-header-color: #252b34;
+  --text-selection: rgba(40, 95, 159, 0.18);
+  --text-highlight-bg: #f5e5aa;
+}
+
+/* The reading surface and Live Preview share the same semantic scale. */
+.markdown-rendered,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  font-family: var(--font-text);
+  font-size: var(--font-text-size);
+  line-height: var(--line-height-normal);
+  letter-spacing: 0.01em;
+}
+.markdown-rendered :is(p, li, td, blockquote) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.markdown-rendered p { margin-block: 0 var(--p-spacing); }
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6) {
+  text-wrap: balance;
+  letter-spacing: 0;
+  margin-top: var(--heading-spacing);
+  margin-bottom: 0.6em;
+}
+.markdown-rendered h1 { margin-top: 0.4em; }
+.markdown-rendered h2 {
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+.markdown-rendered :is(h5, h6) { color: var(--text-muted); }
+.markdown-rendered :is(a, .internal-link),
+.cm-s-obsidian :is(.cm-link, .cm-url, .cm-hmd-internal-link) {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.markdown-rendered strong { font-weight: 650; }
+.markdown-rendered :is(code, pre),
+.cm-s-obsidian :is(.cm-inline-code, .HyperMD-codeblock) {
+  letter-spacing: 0;
+}
+.markdown-rendered :is(table, code),
+.markdown-source-view .cm-table-widget {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Horizontal scrolling belongs to the table region, never to the note. */
+.markdown-preview-view .el-table,
+.markdown-rendered .table-wrapper,
+.markdown-source-view .cm-table-widget .table-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+.markdown-rendered table {
+  border-collapse: collapse;
+  margin-block: 0.8em 1.5em;
+  line-height: 1.65;
+}
+.markdown-rendered :is(th, td) {
+  min-width: 5em;
+  vertical-align: top;
+  padding: var(--table-cell-padding);
+}
+.markdown-rendered th {
+  color: var(--table-header-color);
+  background: var(--table-header-background);
+}
+.markdown-rendered tr:nth-child(even) td { background: var(--table-row-alt-background); }
+.markdown-rendered hr { margin-block: 2em; border-color: var(--background-modifier-border); }
+.markdown-rendered blockquote {
+  margin-inline: 0;
+  padding: 0.5em 1em;
+  color: var(--blockquote-color);
+  border-color: var(--blockquote-border-color);
+}
+.markdown-rendered .callout {
+  padding: 14px 16px;
+  margin-block: 1em 1.3em;
+  border: 1px solid rgba(var(--callout-color), 0.35);
+  background: rgba(var(--callout-color), 0.075);
+}
+.markdown-rendered .callout-title { line-height: 1.55; font-weight: 600; }
+.markdown-rendered .callout-content > :last-child { margin-bottom: 0; }
+
+/* Posters stay faithful to the image. Long JPEGs use native click-to-open. */
+.markdown-rendered img,
+.markdown-source-view .image-embed img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none !important;
+  opacity: 1;
+  border-radius: 4px;
+}
+.markdown-embed {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.metadata-container {
+  margin-block: 0.5em 1.8em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 1em;
+}
+.metadata-property-key { color: var(--text-muted); }
+.markdown-source-view .cm-formatting { color: var(--text-faint); }
+.nav-file-title, .nav-folder-title { line-height: 1.55; }
+.workspace-tab-header-inner-title { font-weight: 500; }
+.view-header-title { font-weight: 600; }
+:is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--background-modifier-border-focus);
+  outline-offset: 2px;
+}
+::selection { background: var(--text-selection); }
+
+@media (max-width: 700px) {
+  body { --file-margins: 20px 18px 48px; --table-cell-padding: 8px 10px; }
+  .markdown-rendered .callout { padding: 12px; }
+  .markdown-embed { padding: 10px 12px; }
+}
+@media print {
+  body { --font-text-size: 11pt; --file-line-width: 100%; }
+  .markdown-rendered { color: #111; background: #fff; letter-spacing: 0; }
+  .markdown-rendered :is(h1,h2,h3,h4,h5,h6) { color: #111; break-after: avoid; }
+  .markdown-rendered :is(a,.internal-link) { color: #174a87; }
+  .markdown-rendered :is(img,table,blockquote) { break-inside: avoid; }
+}

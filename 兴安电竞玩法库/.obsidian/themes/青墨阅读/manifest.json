@@ -1,0 +1,10 @@
+{
+  "name": "青墨阅读",
+  "version": "1.1.1",
+  "minAppVersion": "1.6.0",
+  "author": "俱乐部知识库",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

@@ -1,0 +1,41 @@
+
+/* All rules are scoped to layout-demo pages. Existing notes are untouched. */
+.club-layout-demo{--file-line-width:820px;--font-text-size:16px;--line-height-normal:1.85;--demo-ink:#202c39;--demo-muted:#596878;--demo-rule:#dce3e8;--demo-accent:#17675c;--demo-paper:#ffffff;--demo-panel:#f4f7f8;color:var(--demo-ink);font-family:MiSans,"Microsoft YaHei UI",sans-serif;font-size:16px;line-height:1.85;background:var(--demo-paper)}
+.club-layout-demo .markdown-preview-sizer{max-width:var(--file-line-width);margin:auto;padding:40px 36px 72px}
+.club-layout-demo h1{font-size:34px;line-height:1.35;letter-spacing:.01em;color:var(--demo-ink);font-weight:720;margin:8px 0 18px}
+.club-layout-demo h2{font-size:21px;line-height:1.5;font-weight:680;margin:40px 0 16px;color:var(--demo-ink)}
+.club-layout-demo h3{font-size:17px;line-height:1.6;margin:26px 0 12px}
+.club-layout-demo p{margin:12px 0}.club-layout-demo strong{color:var(--demo-ink);font-weight:700}
+.club-layout-demo a{color:var(--demo-accent);text-decoration:none;text-underline-offset:4px}.club-layout-demo a:hover{text-decoration:underline}
+.club-layout-demo table{width:100%;border-collapse:collapse;border-spacing:0;font-size:15px;line-height:1.75;font-variant-numeric:tabular-nums;margin:12px 0 22px}
+.club-layout-demo th{font-weight:650;text-align:left;background:var(--demo-panel);color:var(--demo-muted);font-size:14px}
+.club-layout-demo td,.club-layout-demo th{padding:12px 14px;border:0;border-bottom:1px solid var(--demo-rule);vertical-align:top}
+.club-layout-demo td img{width:120px;max-height:56px;object-fit:contain;object-position:left;display:block;margin:0 0 8px}
+.club-layout-demo blockquote,.club-layout-demo .callout{border:1px solid var(--demo-rule);border-left-width:1px;background:var(--demo-panel);border-radius:4px;padding:14px 18px;margin:24px 0;color:var(--demo-ink)}
+.club-layout-demo blockquote p,.club-layout-demo .callout p{margin:4px 0}.club-layout-demo .callout-title{font-size:14px;line-height:1.7;font-weight:700;margin:0 0 4px}
+.club-layout-demo .callout-icon{display:none}.club-layout-demo .metadata-container{display:none}
+.club-layout-demo ul{padding-left:22px;margin:12px 0}.club-layout-demo li{margin:7px 0}
+.club-layout-demo hr{height:1px;border:0;background:var(--demo-rule);margin:32px 0}
+.club-layout-demo .foot{color:var(--demo-muted);font-size:13px;border-top:1px solid var(--demo-rule);padding-top:18px;margin-top:36px}
+.club-layout-demo .table-wrapper{overflow-x:auto}.club-layout-demo details{margin-top:24px;padding:15px 18px;border:1px solid var(--demo-rule);border-radius:4px}.club-layout-demo summary{cursor:pointer;min-height:28px;font-weight:650}
+.club-layout-a h2{border-bottom:1px solid var(--demo-rule);padding-bottom:10px}.club-layout-a h1+p{color:var(--demo-muted)}
+.club-layout-b{--file-line-width:920px;--demo-ink:#e7edf5;--demo-muted:#a5b5c8;--demo-rule:#354456;--demo-accent:#83ccbc;--demo-paper:#19232f;--demo-panel:#223141;--line-height-normal:1.75;line-height:1.75}
+.club-layout-b .markdown-preview-sizer{padding:38px 42px 64px}.club-layout-b h1{font-size:32px;margin-bottom:12px}.club-layout-b h2{font-size:19px;margin-top:30px;background:var(--demo-panel);padding:9px 14px;border-radius:0}.club-layout-b td,.club-layout-b th{padding:10px 16px}.club-layout-b tbody tr:nth-child(even){background:#1e2b39}.club-layout-b .callout{border-radius:0;background:transparent;border-color:#577969}.club-layout-b td img{background:#f4f6f7;border-radius:2px;padding:4px}
+.club-layout-c{--file-line-width:880px;--demo-ink:#292f2c;--demo-muted:#62675c;--demo-rule:#c7c8b9;--demo-accent:#755229;--demo-paper:#f4f3e9;--demo-panel:#eaece2;--line-height-normal:1.95;font-family:"Microsoft YaHei UI",sans-serif;line-height:1.95}
+.club-layout-c .markdown-preview-sizer{padding:50px 56px 70px;border-left:1px solid var(--demo-rule);border-right:1px solid var(--demo-rule)}
+.club-layout-c h1{font-family:"Noto Serif CJK SC","SimSun",serif;font-size:38px;letter-spacing:.08em;font-weight:600;margin-bottom:18px;border-top:3px double var(--demo-ink);padding-top:24px}
+.club-layout-c h2{font-family:"Noto Serif CJK SC","SimSun",serif;font-size:24px;font-weight:600;border-bottom:3px double var(--demo-rule);padding-bottom:8px;margin-top:42px}
+.club-layout-c th{background:transparent;border-top:1px solid var(--demo-ink);border-bottom:1px solid var(--demo-ink);color:var(--demo-ink)}
+.club-layout-c td,.club-layout-c th{padding:12px 10px}.club-layout-c .callout{border:0;border-top:1px solid var(--demo-rule);border-bottom:1px solid var(--demo-rule);border-radius:0;background:transparent;padding:16px 0}
+.club-layout-d{--demo-accent:#204f8d}.club-layout-d h1{font-size:40px}.club-layout-d h2{border-top:2px solid var(--demo-ink);padding-top:14px}
+.club-layout-e{--demo-paper:#f2f7fa;--demo-accent:#245e86}.club-layout-e h1{background:#214f65;color:white;margin:-40px -36px 30px;padding:32px 36px}.club-layout-e th{background:#dcebf2}
+.club-layout-f{--demo-paper:#fcfcfc;--demo-accent:#6c4541}.club-layout-f h1{font-family:SimSun,serif;font-size:39px}.club-layout-f h2{border-top:1px solid var(--demo-rule);padding-top:22px}.club-layout-f td:first-child{font-weight:650}
+@media(max-width:650px){.club-layout-demo{--file-line-width:100%;font-size:16px}.club-layout-demo .markdown-preview-sizer{padding:28px 20px 48px;border:0}.club-layout-demo h1{font-size:28px;letter-spacing:0}.club-layout-demo h2{font-size:20px}.club-layout-demo table{font-size:14px}.club-layout-demo th{font-size:13px}.club-layout-demo td,.club-layout-demo th{padding:10px 9px}.club-layout-demo .callout{padding:12px}.club-layout-demo td img{max-width:110px;width:100%}.club-layout-e h1{margin:-28px -20px 26px;padding:28px 20px}}
+
+.club-layout-demo{--text-normal:var(--demo-ink);--text-muted:var(--demo-muted);--text-faint:var(--demo-muted);--background-primary:var(--demo-paper);--background-secondary:var(--demo-panel);--h1-color:var(--demo-ink);--h2-color:var(--demo-ink);--h3-color:var(--demo-ink);--bold-color:var(--demo-ink);--callout-title-color:var(--demo-ink)}
+.club-layout-demo .metadata-container,.club-layout-demo .inline-title{display:none!important}
+.club-layout-demo .callout-title,.club-layout-demo .callout-content{color:var(--demo-ink)}
+.club-layout-demo .callout{--callout-blend-mode:normal;mix-blend-mode:normal!important}
+.club-layout-demo td:first-child,.club-layout-demo th:first-child{white-space:nowrap}
+.club-layout-demo table{width:100%!important}
+.club-layout-demo p > img{display:inline-block;width:110px;max-height:60px;object-fit:contain;vertical-align:middle;margin-right:22px}

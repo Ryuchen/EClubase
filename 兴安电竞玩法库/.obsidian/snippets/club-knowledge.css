@@ -1,0 +1,15 @@
+/* Club knowledge pages: content first, no image cropping. */
+.club-doc,.club-gameplay{--file-line-width:1000px;--club-accent:#8bafdb;--font-text-size:16px;--line-height-normal:1.75}
+.club-xingan{--club-accent:#d9bb76}.club-shenglang{--club-accent:#8ebff3}
+.club-doc h1,.club-gameplay h1{font-size:2.15em;letter-spacing:.02em;line-height:1.25;margin-bottom:1.2em}
+.club-doc h2,.club-gameplay h2{font-size:1.3em;border-bottom:1px solid var(--background-modifier-border);padding-bottom:.45em;margin-top:2.2em}
+.club-gameplay .metadata-container{display:none}.club-gameplay .markdown-embed-title{display:none}
+.club-gameplay .markdown-embed{border:0;padding:0;margin:0}.club-gameplay .markdown-embed-content{max-height:none}
+.club-gameplay table,.club-doc table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:.95em}
+.club-gameplay th,.club-doc th{background:var(--background-secondary);font-weight:650;white-space:normal}
+.club-gameplay td,.club-gameplay th,.club-doc td,.club-doc th{padding:.7em .85em;vertical-align:middle}
+.club-gameplay tbody tr:nth-child(even),.club-doc tbody tr:nth-child(even){background:color-mix(in srgb,var(--background-secondary) 50%,transparent)}
+.club-gameplay img,.club-doc img{display:block;max-width:100%;height:auto!important;object-fit:contain;border-radius:8px;margin:1.3em auto}
+.club-gameplay .callout{border-radius:10px;margin:1.2em 0}.club-gameplay .internal-link{font-weight:500}
+.club-gameplay .external-link{word-break:break-word}.club-doc ul,.club-gameplay ul{padding-left:1.5em}
+@media(max-width:650px){.club-gameplay,.club-doc{--file-line-width:100%;--font-text-size:16px}.club-gameplay table,.club-doc table{font-size:.88em}.club-gameplay td,.club-gameplay th{padding:.5em}.club-gameplay h1{font-size:1.8em}}

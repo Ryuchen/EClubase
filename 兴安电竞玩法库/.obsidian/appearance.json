@@ -1,0 +1,10 @@
+{
+  "baseFontSize": 17,
+  "textFontFamily": "MiSans,Microsoft YaHei UI,Microsoft YaHei",
+  "enabledCssSnippets": [],
+  "showRibbon": true,
+  "nativeMenus": false,
+  "cssTheme": "荧光手记",
+  "interfaceFontFamily": "MiSans,Microsoft YaHei UI,Microsoft YaHei",
+  "theme": "obsidian"
+}

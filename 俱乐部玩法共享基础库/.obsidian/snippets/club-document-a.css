@@ -1,0 +1,136 @@
+/* 俱乐部玩法 / A 清晰文档 / 2026-11-04
+ * User selected A. Local reading styles; never changes business content.
+ * The fallback also covers future notes and generated retired shared mirrors.
+ */
+:is(.markdown-preview-view,.markdown-source-view.mod-cm6):not(.club-layout-demo){
+  --club-paper:#fff;--club-ink:#202c39;--club-muted:#596878;
+  --club-line:#dce3e8;--club-panel:#f4f7f8;--club-link:#17675c;
+  --file-line-width:820px;--font-text-size:16px;--line-height-normal:1.85;
+  --font-text:MiSans,"Microsoft YaHei UI",sans-serif;
+  --text-normal:var(--club-ink);--text-muted:var(--club-muted);--text-faint:var(--club-muted);
+  --text-accent:var(--club-link);--text-accent-hover:#104e46;
+  --link-color:var(--club-link);--link-color-hover:#104e46;
+  --link-external-color:var(--club-link);--bold-color:var(--club-ink);
+  --h1-color:var(--club-ink);--h2-color:var(--club-ink);--h3-color:var(--club-ink);
+  --h4-color:var(--club-ink);--h5-color:var(--club-ink);--h6-color:var(--club-ink);
+  --background-primary:var(--club-paper);--background-primary-alt:var(--club-panel);
+  --background-secondary:var(--club-panel);--background-secondary-alt:#eef2f4;
+  --background-modifier-border:var(--club-line);--background-modifier-form-field:var(--club-paper);
+  --background-modifier-hover:#edf2f4;--background-modifier-active-hover:#e3ecea;
+  --background-modifier-message:#f0f4f6;--text-selection:#cbe3e7;
+  --code-background:#edf2f5;--code-normal:#283d50;--code-comment:#637585;
+  --code-function:#6845a1;--code-keyword:#81522c;--code-string:#246852;
+  --code-property:#215c8a;--code-value:#81522c;--code-operator:#3b5163;
+  --table-border-color:var(--club-line);--table-header-background:var(--club-panel);
+  --table-header-color:var(--club-muted);--table-text-color:var(--club-ink);
+  --table-row-background-hover:#f2f7f6;--callout-blend-mode:normal;
+  --checkbox-border-color:#7d8c97;--checkbox-color:var(--club-link);
+  color:var(--club-ink);background:var(--club-paper);
+  font-family:var(--font-text);font-size:16px;line-height:1.85;
+  color-scheme:light;
+}
+.markdown-preview-view:not(.club-layout-demo) .markdown-preview-sizer{
+  max-width:var(--file-line-width)!important;margin-inline:auto;
+  padding:40px 36px 72px;box-sizing:border-box;
+}
+.markdown-preview-view.club-page-price{--file-line-width:1000px}
+.markdown-preview-view.club-page-home,.markdown-preview-view.club-page-index{--file-line-width:1040px}
+.markdown-preview-view.club-page-source{--file-line-width:900px}
+.markdown-preview-view:not(.club-layout-demo) h1{
+  font-family:var(--font-text);font-size:34px;font-weight:720;line-height:1.35;
+  letter-spacing:.01em;margin:8px 0 22px;color:var(--club-ink);
+}
+.markdown-preview-view:not(.club-layout-demo) h2{
+  font-size:21px;line-height:1.5;font-weight:680;margin:38px 0 16px;
+  padding:0 0 10px;border-bottom:1px solid var(--club-line);color:var(--club-ink);
+}
+.markdown-preview-view:not(.club-layout-demo) h3{
+  font-size:18px;line-height:1.6;font-weight:650;margin:26px 0 12px;color:var(--club-ink);
+}
+.markdown-preview-view:not(.club-layout-demo) :is(h4,h5,h6){font-size:16px;line-height:1.7;margin:22px 0 10px}
+.markdown-preview-view:not(.club-layout-demo) p{margin:12px 0;line-height:1.85}
+.markdown-preview-view:not(.club-layout-demo) :is(ul,ol){padding-left:1.6em;margin:12px 0}
+.markdown-preview-view:not(.club-layout-demo) li{margin:6px 0;line-height:1.85}
+.markdown-preview-view:not(.club-layout-demo) li :is(ul,ol){margin:6px 0}
+.markdown-preview-view:not(.club-layout-demo) :is(a,.internal-link,.external-link){
+  color:var(--club-link);text-decoration:none;text-underline-offset:4px;overflow-wrap:anywhere;
+}
+.markdown-preview-view:not(.club-layout-demo) a:hover{text-decoration:underline}
+.markdown-preview-view:not(.club-layout-demo) :is(.el-table,.table-wrapper){overflow-x:auto;max-width:100%}
+.markdown-preview-view:not(.club-layout-demo) table{
+  width:100%;border-collapse:collapse;border-spacing:0;font-size:15px;
+  line-height:1.75;font-variant-numeric:tabular-nums;margin:12px 0 22px;
+}
+.markdown-preview-view:not(.club-layout-demo) :is(td,th){
+  border:0;border-bottom:1px solid var(--club-line);padding:12px 14px;
+  vertical-align:top;line-height:1.75;overflow-wrap:anywhere;
+}
+.markdown-preview-view:not(.club-layout-demo) th{
+  background:var(--club-panel);font-size:14px;font-weight:650;color:var(--club-muted);
+  white-space:normal;text-align:left;
+}
+.markdown-preview-view:not(.club-layout-demo) td{color:var(--club-ink)}
+.markdown-preview-view:not(.club-layout-demo) tbody tr:nth-child(even){background:#fafcfc}
+.markdown-preview-view:not(.club-layout-demo) tbody tr:hover{background:#f2f7f6}
+.markdown-preview-view.club-page-price :is(th,td){text-align:right;font-variant-numeric:tabular-nums;min-width:84px}
+.markdown-preview-view.club-page-price table{font-size:16px}
+.markdown-preview-view.club-page-price th{font-size:14px}
+.markdown-preview-view:not(.club-layout-demo) :is(blockquote,.callout){
+  border:1px solid var(--club-line);border-left-width:1px;border-radius:4px;
+  background:var(--club-panel);padding:14px 18px;margin:24px 0;color:var(--club-ink);
+}
+.markdown-preview-view:not(.club-layout-demo) .callout{mix-blend-mode:normal!important;--callout-blend-mode:normal}
+.markdown-preview-view:not(.club-layout-demo) .callout-title{color:var(--club-ink);font-size:14px;line-height:1.7;font-weight:700;gap:8px}
+.markdown-preview-view:not(.club-layout-demo) .callout-content{color:var(--club-ink)}
+.markdown-preview-view:not(.club-layout-demo) :is(blockquote,.callout) p{margin:6px 0}
+.markdown-preview-view:not(.club-layout-demo) .callout[data-callout="warning"]{background:#fff8eb;border-color:#e1c58e}
+.markdown-preview-view:not(.club-layout-demo) :is(.callout[data-callout="danger"],.callout[data-callout="failure"]){background:#fff4f2;border-color:#dcaaa2}
+.markdown-preview-view:not(.club-layout-demo) .callout-icon{color:var(--club-muted)}
+.markdown-preview-view:not(.club-layout-demo) .callout-icon svg{width:17px;height:17px}
+.markdown-preview-view:not(.club-layout-demo) .callout.is-collapsible .callout-title{min-height:28px}
+.markdown-preview-view:not(.club-layout-demo) hr{height:1px;border:0;background:var(--club-line);margin:32px 0}
+.markdown-preview-view:not(.club-layout-demo) pre{background:#edf2f5;border:1px solid var(--club-line);border-radius:4px;padding:18px;overflow-x:auto}
+.markdown-preview-view:not(.club-layout-demo) :is(code,kbd){font-size:.9em;font-family:Consolas,"Cascadia Mono",monospace;color:#283d50}
+.markdown-preview-view:not(.club-layout-demo) :not(pre)>code{background:#edf2f5;border-radius:3px;padding:.15em .35em;overflow-wrap:anywhere}
+.markdown-preview-view:not(.club-layout-demo) img{display:block;max-width:100%;height:auto!important;object-fit:contain;margin:20px auto;border-radius:4px}
+.markdown-preview-view:not(.club-layout-demo) .markdown-embed{border:0;padding:0;margin:0}
+.markdown-preview-view:not(.club-layout-demo) .markdown-embed-content{max-height:none}
+.markdown-preview-view:not(.club-layout-demo) .markdown-embed .markdown-preview-sizer{padding:0!important;margin:0;max-width:none!important}
+.markdown-preview-view:not(.club-layout-demo) .markdown-embed .mod-header{display:none!important}
+.markdown-preview-view:not(.club-layout-demo) :is(.markdown-embed-title,.embed-title){display:none}
+.markdown-preview-view:not(.club-layout-demo) .markdown-embed :is(.el-h1,.metadata-container,.inline-title){display:none!important}
+.markdown-preview-view:not(.club-layout-demo) .metadata-container{display:none!important}
+.markdown-preview-view:not(.club-layout-demo):has(.markdown-preview-sizer>.el-h1)>.markdown-preview-sizer>.mod-header .inline-title{display:none}
+/* Source records retain a small provenance panel; editing always retains all properties. */
+.markdown-preview-view.club-page-source>.markdown-preview-sizer>.mod-header>.metadata-container{
+  display:block!important;padding:14px 16px;border:1px solid var(--club-line);border-radius:4px;
+  background:var(--club-panel);font-size:13px;margin:8px 0 26px;
+}
+.markdown-preview-view.club-page-source .metadata-properties-heading{display:none}
+.markdown-preview-view.club-page-source .metadata-property:not(:is([data-property-key="brand"],[data-property-key="status"],[data-property-key="source_checked"],[data-property-key="rules_source_checked"],[data-property-key="reviewed"],[data-property-key="platforms"])){display:none}
+.markdown-preview-view.club-page-source .metadata-property{font-size:13px;--metadata-input-font-size:13px;--metadata-label-font-size:12px}
+.markdown-preview-view.club-page-source .metadata-add-button{display:none}
+.markdown-preview-view.club-page-history{--club-link:#586b74}
+.markdown-preview-view:not(.club-layout-demo) .bases-embed{border:1px solid var(--club-line);border-radius:4px;overflow-x:auto;--background-primary:var(--club-paper);--background-secondary:var(--club-panel);color:var(--club-ink)}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) .cm-scroller{font-family:var(--font-text);font-size:16px;line-height:1.85;color:var(--club-ink)}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) .cm-content{caret-color:var(--club-ink)}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) .cm-cursor{border-left-color:var(--club-ink)}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) :is(.cm-table-widget,.cm-embed-block){max-width:100%}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) .cm-table-widget{overflow-x:auto;font-variant-numeric:tabular-nums}
+.markdown-source-view.mod-cm6:not(.club-layout-demo) .callout{mix-blend-mode:normal;--callout-blend-mode:normal}
+@media(max-width:650px){
+  :is(.markdown-preview-view,.markdown-source-view.mod-cm6):not(.club-layout-demo){--file-line-width:100%;--font-text-size:16px;font-size:16px}
+  .markdown-preview-view:not(.club-layout-demo) .markdown-preview-sizer{padding:24px 20px 48px}
+  .markdown-preview-view:not(.club-layout-demo) h1{font-size:28px;letter-spacing:0}
+  .markdown-preview-view:not(.club-layout-demo) h2{font-size:20px;margin-top:30px}
+  .markdown-preview-view:not(.club-layout-demo) :is(td,th){padding:10px 9px}
+  .markdown-preview-view:not(.club-layout-demo) table{font-size:14px}
+  .markdown-preview-view.club-page-price table{min-width:340px;font-size:15px}
+  .markdown-preview-view:not(.club-layout-demo) .callout{padding:12px 14px}
+  .markdown-preview-view.club-page-source .metadata-property{--metadata-label-width:125px}
+}
+@media print{
+  .markdown-preview-view:not(.club-layout-demo){background:white;color:#202c39}
+  .markdown-preview-view:not(.club-layout-demo) :is(h1,h2,h3){break-after:avoid}
+  .markdown-preview-view:not(.club-layout-demo) :is(tr,.callout){break-inside:avoid}
+}

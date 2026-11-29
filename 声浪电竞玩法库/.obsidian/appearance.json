@@ -1,0 +1,15 @@
+{
+  "baseFontSize": 17,
+  "textFontFamily": "MiSans,Microsoft YaHei UI,Microsoft YaHei",
+  "enabledCssSnippets": [
+    "club-professional-reading",
+    "shenglang-rulebook",
+    "shenglang-workbench"
+  ],
+  "cssTheme": "荧光手记",
+  "showRibbon": true,
+  "interfaceFontFamily": "MiSans,Microsoft YaHei UI,Microsoft YaHei",
+  "theme": "obsidian",
+  "showViewHeader": false,
+  "nativeMenus": false
+}

@@ -1,0 +1,15 @@
+# Obsidian 本机工作区和回收站
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+.trash/
+
+# 插件本地配置与同步记录
+**/.obsidian/plugins/*/data.json
+**/.obsidian/plugins/club-shared-base-sync/state.json
+**/.obsidian/plugins/club-shared-base-sync/sync-health.json
+**/.obsidian/plugins/club-shared-base-sync/history/
+**/.obsidian/plugins/club-shared-base-sync/snapshots/
+**/.obsidian/plugins/club-shared-base-sync/conflicts/
+
+# 共享基础库的竞品原始附件
+/俱乐部玩法共享基础库/99_附件/竞品原图/
