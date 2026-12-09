@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f2f4f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121419" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="兴安电竞俱乐部。查看三角洲行动玩法、KOOK 9377 双端价目、活动、积分、充值福利与点单须知。">
+  <title>兴安电竞 · 俱乐部</title>
+  <link rel="icon" href="assets/club-logo-still.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css?v=bc3cf0ce95">
+  <script src="kook-prices.js?v=cded34b497" defer></script>
+  <script src="tier-data.js?v=8ce65bd19c" defer></script>
+  <script src="catalog-data.js?v=e79883cb40" defer></script>
+  <script src="catalog-categories.js?v=9d818df5a5" defer></script>
+  <script src="play-guides.js?v=30b2a866a8" defer></script>
+  <script src="catalog.js?v=9f51aa389c" defer></script>
+  <script src="kook-posters.js?v=a3e3fb2f6b" defer></script>
+  <script src="contact.js?v=d8d4a81ec4" defer></script>
+  <script src="app.js?v=09b0fbeec4" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7M5.5 10v10h13V10M10 20v-6h4v6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.2 7h7.6a4 4 0 0 1 4 3.2l1.1 5a2.1 2.1 0 0 1-3.5 2l-2.2-2.3H8.8L6.6 17.2a2.1 2.1 0 0 1-3.5-2l1.1-5a4 4 0 0 1 4-3.2Z M8 10v4m-2-2h4m5.5-.3h.1m2.8 1.5h.1"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 7h18v4H3zm9 0v13m0-13c-1-3.5-5.5-5-5.5-1.6C6.5 7 9 7 12 7Zm0 0c1-3.5 5.5-5 5.5-1.6C17.5 7 15 7 12 7Z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0M4 12v4.5a1 1 0 0 0 1 1h2v-6H5a1 1 0 0 0-1 1Zm16 0v4.5a1 1 0 0 1-1 1h-2v-6h2a1 1 0 0 1 1 1Zm0 4c0 3-2 4-5 4h-2"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M12 16.5v4m-4 0h8"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="6.4" y="2.8" width="11.2" height="18.4" rx="2.4"/><path d="M10.5 17.5h3"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="i-guide" viewBox="0 0 24 24"><path d="M7 4h11a2 2 0 0 1 2 2v14H7a3 3 0 0 1 0-6h13M4 17V7a3 3 0 0 1 3-3m3 4h6m-6 3h4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3c1.1 5.2 3.8 7.9 9 9-5.2 1.1-7.9 3.8-9 9-1.1-5.2-3.8-7.9-9-9 5.2-1.1 7.9-3.8 9-9Zm7 1h4m-2-2v4"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20.5 9V7a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-2m-5-7h5.2v7h-5.2a3.5 3.5 0 1 1 0-7Zm.2 3.5h.1"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 3V5Zm4 5h8m-8 3h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="5.8"/><path d="m15.4 15.4 4.1 4.1"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M8 16 17 7m-7 0h7v7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 7 3v5c0 4-2.8 7.3-7 9-4.2-1.7-7-5-7-9V6l7-3Z M9 11.5l2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m4 7 8-4 8 4v10l-8 4-8-4V7Zm0 0 8 4 8-4m-8 4v10M8 5l8 4"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="9" cy="9.5" r="1.5"/><path d="m4 16 4-3 3.5 2.5L16 11l4 4"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#home" id="skip-content">跳到当前页面内容</a>
+  <!-- Lucian UX/UI Prompt #001 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#001 -->
+  <header class="topbar" id="app-topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" aria-label="兴安电竞首页">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/club-logo-still.webp">
+          <img src="assets/club-logo.webp" width="34" height="34" alt="">
+        </picture>
+        <span>KOOK 9377</span>
+      </a>
+      <span class="compact-title" id="compact-title" aria-hidden="true"></span>
+      <a class="contact-link" href="https://work.weixin.qq.com/kfid/kfc4e0c5e739c9d2535" target="_blank" rel="noopener noreferrer" aria-label="联系企业微信客服"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>客服</a>
+    </div>
+  </header>
+
+  <main class="app-main" id="app-main">
+    <section class="page home-page" id="home" data-screen="home" aria-labelledby="home-title">
+      <div class="page-heading home-heading">
+        <h1 id="home-title" tabindex="-1">兴安电竞</h1>
+      </div>
+      <button class="search-launch" type="button" data-open-search aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜商品、玩法或福利</span>
+      </button>
+
+      <!-- Lucian UX/UI Prompt #339 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#339 -->
+      <div class="feature-carousel" aria-label="俱乐部精选">
+        <div class="feature-track" id="feature-track" tabindex="0" aria-label="左右滑动浏览精选"></div>
+        <template id="feature-club">
+          <article class="feature-slide feature-poster feature-club">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" data-srcset="assets/club-banner-still.webp">
+              <img class="feature-art" data-src="assets/club-banner.webp" width="800" height="450" alt="兴安电竞，KOOK 9377" decoding="async" fetchpriority="high">
+            </picture>
+            <div class="feature-copy">
+              <h2 class="sr-only">兴安电竞俱乐部</h2>
+              <div class="feature-footer">
+                <div><p class="feature-meta">营业时间</p><p class="feature-caption">08:00 至次日 02:00</p></div>
+                <a class="feature-action" href="#catalog">逛商品 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </template>
+        <template id="feature-product">
+          <article class="feature-slide feature-poster feature-product">
+            <img class="feature-art" width="832" height="468" alt="" decoding="async">
+            <div class="feature-copy">
+              <div class="feature-footer">
+                <div><h2 class="feature-name"></h2><p class="feature-caption"></p></div>
+                <button type="button" class="feature-action" aria-haspopup="dialog">看玩法 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+        </template>
+        <div class="feature-controls">
+          <div class="feature-dots" aria-label="选择精选卡片"></div>
+          <div class="feature-arrows">
+            <button class="icon-button" type="button" data-feature-step="-1" aria-label="上一张精选" disabled><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <button class="icon-button" type="button" data-feature-step="1" aria-label="下一张精选"><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <a class="home-guide" href="#guide/order">
+        <span class="quick-icon sky"><svg class="icon" aria-hidden="true"><use href="#i-guide"/></svg></span>
+        <span><strong>第一次来兴安？</strong><small>看点单流程、房卡和售后须知</small></span>
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </a>
+
+      <!-- Lucian UX/UI Prompt #214 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#214 -->
+      <nav class="quick-grid" aria-label="俱乐部快捷入口">
+        <a href="#catalog"><span class="quick-icon mint"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>全部商品</a>
+        <a href="#guide/order"><span class="quick-icon rose"><svg class="icon" aria-hidden="true"><use href="#i-guide"/></svg></span>点单须知</a>
+        <a href="#updates"><span class="quick-icon gold"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>公告</a>
+        <a href="#points"><span class="quick-icon rose"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>积分福利</a>
+        <a href="#recharge"><span class="quick-icon mint"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span>充值福利</a>
+        <a href="#guide/contact" data-open-contact="order" aria-haspopup="dialog"><span class="quick-icon sky"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>去点单</a>
+      </nav>
+
+      <section class="home-section channel-panel" id="evergreen" aria-labelledby="evergreen-title">
+        <div class="section-heading">
+          <h2 id="evergreen-title" tabindex="-1">常驻活动</h2>
+          <time class="notice-date" datetime="2026-11-29">11 月 29 日公告</time>
+        </div>
+        <p class="evergreen-terms"><strong>四项优惠择一使用</strong>，常规单的体验版不参与。</p>
+        <section class="trial-reward" aria-labelledby="trial-reward-title">
+          <h3 id="trial-reward-title">常规单累计 <b>5</b> 笔，赠体验单<svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></h3>
+          <dl>
+            <div><dt><strong>绝密</strong><small>每笔实付超过 ¥188</small></dt><dd aria-describedby="reward-98-note">¥98 <small>体验单</small><sup aria-hidden="true">1</sup></dd></div>
+            <div><dt><strong>机密</strong><small>每笔实付超过 ¥138</small></dt><dd aria-describedby="reward-68-note">¥68 <small>体验单</small><sup aria-hidden="true">2</sup></dd></div>
+          </dl>
+        </section>
+        <dl class="evergreen-offers">
+          <div class="offer-weekend"><dt><span>周末折扣</span><b><span>95<small> 折</small></span></b></dt><dd>每周六、周日，常规单享受此折扣。</dd></div>
+          <div class="offer-credit"><dt><span>对局返预存</span><b><span><small>¥</small>50</span></b></dt><dd>常规单对局中出「心」或「泪」，返 ¥50 至预存余额。</dd></div>
+          <div class="offer-extra"><dt><span>趣味单加购</span><b><span>+40<small>%</small></span></b></dt><dd><strong>每笔趣味单限加购一次。</strong>当天加购同难度的常规物资单，由原组陪玩接单。加购单保底上浮 40%，两单均不限价格。</dd></div>
+        </dl>
+        <footer class="section-notes" aria-label="赠送体验单的保底说明">
+          <ol>
+            <li id="reward-98-note"><strong>¥98 体验单</strong>保底可选绝密 588 万或机密 988 万哈夫币。</li>
+            <li id="reward-68-note"><strong>¥68 体验单</strong>限机密，保底 428 万哈夫币。</li>
+          </ol>
+        </footer>
+      </section>
+
+      <section class="home-section" aria-labelledby="picks-title">
+        <div class="section-heading">
+          <h2 id="picks-title">三角洲精选</h2>
+          <a class="text-action" href="#catalog">全部商品 <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        </div>
+        <div class="pick-grid" id="home-picks"></div>
+      </section>
+    </section>
+
+    <section class="page" id="catalog" data-screen="catalog" aria-labelledby="catalog-title" hidden>
+      <div class="page-heading">
+        <h1 id="catalog-title" tabindex="-1">全部商品</h1>
+        <button type="button" class="icon-button" data-open-search aria-label="搜索玩法" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+      </div>
+      <fieldset class="game-filter" id="catalog-game">
+        <legend class="sr-only">按游戏筛选商品</legend>
+        <label><input class="sr-only" type="radio" name="catalog-game" value="三角洲" checked><span>三角洲</span></label>
+        <label><input class="sr-only" type="radio" name="catalog-game" value="英雄联盟" data-route="lol"><span>英雄联盟</span></label>
+        <label><input class="sr-only" type="radio" name="catalog-game" value="瓦罗兰特" data-route="valorant"><span>瓦罗兰特</span></label>
+      </fieldset>
+      <div class="screen-controls catalog-controls">
+        <fieldset class="segmented platform-toggle" id="catalog-platform" data-segments="2">
+          <legend class="sr-only">选择游戏端</legend>
+          <label><input class="sr-only" type="radio" name="catalog-platform" value="pc" checked><span><svg class="icon" aria-hidden="true"><use href="#i-pc"/></svg>端游</span></label>
+          <label><input class="sr-only" type="radio" name="catalog-platform" value="mobile"><span><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg>手游</span></label>
+        </fieldset>
+        <!-- Lucian UX/UI Prompt #242 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#242 -->
+        <div class="filter-chips" id="catalog-chips" role="group" aria-label="按订单类别筛选商品"></div>
+      </div>
+      <div class="catalog-info">
+        <p id="catalog-count" role="status"></p>
+      </div>
+      <ul class="pick-grid store-grid" id="catalog-groups" aria-label="商品列表"></ul>
+      <div class="empty-state" id="catalog-empty" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>
+        <h2>没有符合条件的商品</h2>
+        <button type="button" class="secondary-button" id="catalog-see-all">清除筛选</button>
+      </div>
+    </section>
+
+    <section class="page" id="updates" data-screen="updates" aria-labelledby="updates-title" hidden>
+      <div class="page-heading"><h1 id="updates-title" tabindex="-1">公告</h1></div>
+      <div class="screen-controls">
+        <nav class="segmented" id="activity-kinds" data-segments="2" aria-label="公告分类">
+          <a href="#updates/events/evergreen" data-kind="events" aria-current="true">活动</a>
+          <a href="#updates/notices/evergreen" data-kind="notices">通知</a>
+        </nav>
+        <nav class="activity-periods" id="activity-periods" aria-label="公告时效">
+          <a href="#updates/events/evergreen" data-period="evergreen" aria-current="true">常驻</a>
+          <a href="#updates/events/limited" data-period="limited">限时</a>
+        </nav>
+      </div>
+      <div data-activity-kind="events" data-activity-period="evergreen">
+        <div class="activity-list">
+          <details name="club-activity" data-activity="evergreen-perks" data-activity-posters="evergreen" data-poster-title="常驻活动与使用条件">
+            <summary><span>常规单与趣味单常驻活动</span><time datetime="2026-11-29">11 月 29 日</time></summary>
+            <template><p>每笔趣味单限加购一次，加购条件见<a class="text-action" href="#evergreen">首页常驻活动</a>。</p></template>
+          </details>
+          <details name="club-activity" data-activity="demulan" data-poster-title="德穆兰任务海报">
+            <summary><span>德穆兰任务单</span><time datetime="2026-10-16">10 月 16 日</time></summary>
+            <template>
+              <p>任务代做、按时陪做各有档位。</p>
+            </template>
+          </details>
+          <details name="club-activity" data-activity="polaris">
+            <summary><span>极星守望与入侵玩法</span><time datetime="2026-10-16">10 月 16 日</time></summary>
+            <template>
+              <p>限定绝密航天。</p>
+            </template>
+          </details>
+          <details name="club-activity" data-activity="thursday" data-poster-title="星期四活动海报">
+            <summary><span>疯狂星期四</span><time datetime="2026-09-23">9 月 23 日</time></summary>
+            <template>
+              <p>每周四可下单。海报列出手游机密 138 元、绝密 158 元，端游机密和绝密各 488 元，保底按所选档位计算。</p>
+            </template>
+          </details>
+        </div>
+      </div>
+      <div data-activity-kind="events" data-activity-period="limited" hidden>
+        <section class="activity-group" aria-labelledby="limited-title">
+          <h2 id="limited-title">限时玩法</h2>
+          <p class="channel-copy">当前开放档期请向接待确认。</p>
+          <div class="activity-list">
+            <details name="club-activity" data-activity="red-brick" data-poster-title="红砖活动海报">
+              <summary><span>曼德尔红砖</span><time datetime="2026-11-13">11 月 13 日</time></summary>
+              <template>
+                <p>带出 1 块猩红曼德尔砖可选两档。¥388 保底 688 万哈夫币，撤离失败也计入。¥588 保底 1188 万哈夫币，仅计成功撤离。2 块、3 块和 5 块的档位见下方海报。</p>
+              </template>
+            </details>
+            <details name="club-activity" data-activity="raven" data-poster-title="渡鸦路灯海报">
+              <summary><span>渡鸦路灯限定玩法</span><time datetime="2026-10-24">10 月 24 日</time></summary>
+              <template>
+                <p>端游绝密的三种路灯任务按目标分别计价。</p>
+              </template>
+            </details>
+          </div>
+        </section>
+        <section class="activity-group" aria-labelledby="past-updates-title">
+          <h2 id="past-updates-title">往期活动</h2>
+          <div class="activity-list">
+            <details name="club-activity" data-activity="halloween">
+              <summary><span>万圣节活动</span><time datetime="2026-10-29">10.29–11.02</time></summary>
+            </details>
+            <details name="club-activity" data-activity="half-year">
+              <summary><span>半周年活动</span><time datetime="2026-10-16">10.16–10.25</time></summary>
+            </details>
+            <details name="club-activity" data-activity="mid-autumn">
+              <summary><span>中秋与国庆双节</span><time datetime="2026-09-19">09.19–10.11</time></summary>
+            </details>
+            <details name="club-activity" data-activity="teachers-day">
+              <summary><span>教师节活动</span><time datetime="2026-09-09">09.09–09.13</time></summary>
+            </details>
+            <details name="club-activity" data-activity="summer-survival">
+              <summary><span>极限生存大挑战</span></summary>
+            </details>
+            <details name="club-activity" data-activity="qixi">
+              <summary><span>七夕活动</span><time datetime="2026-08-16">08.16–08.22</time></summary>
+            </details>
+            <details name="club-activity" data-activity="treasure-month">
+              <summary><span>宝藏月活动</span><time datetime="2026-08-08">08.08–09.03</time></summary>
+            </details>
+            <details name="club-activity" data-activity="august">
+              <summary><span>8 月特惠</span></summary>
+            </details>
+            <details name="club-activity" data-activity="summer-checkin">
+              <summary><span>暑期打卡</span><time datetime="2026-07-04">07.04–08.31</time></summary>
+            </details>
+            <details name="club-activity" data-activity="dragon-boat">
+              <summary><span>端午活动</span></summary>
+            </details>
+            <details name="club-activity" data-activity="children-day">
+              <summary><span>六一活动</span></summary>
+            </details>
+          </div>
+        </section>
+      </div>
+      <div data-activity-kind="notices" data-activity-period="evergreen" hidden>
+        <div class="activity-list">
+          <details name="club-activity" data-activity="boss-safe" data-activity-posters="154532488897627136" data-poster-title="保险柜上新海报">
+            <summary><span>撬开 BOSS 的保险柜</span><time datetime="2026-12-02">12 月 2 日</time></summary>
+            <template>
+              <button type="button" class="poster-image-button activity-cover" aria-label="放大保险柜上新封面" aria-haspopup="dialog">
+                <img src="assets/kook/covers/4Pt1d6kH6F0go09e.webp" width="672" height="378" alt="撬开 BOSS 的保险柜封面" loading="lazy" decoding="async">
+              </button>
+              <p>端游绝密上新。默认航天，分基础版和进阶版。完成任务的对局需成功撤离且撤离金额超过 800 万哈夫币。</p>
+              <button type="button" class="primary-button" data-open-product="154532488897627136" aria-haspopup="dialog">查看保险柜套餐报价</button>
+            </template>
+          </details>
+        </div>
+        <section class="activity-group" aria-labelledby="november-updates-title">
+          <h2 id="november-updates-title">11 月 7 日 · 八款趣味玩法上新</h2>
+          <div class="activity-list">
+            <details name="club-activity" data-activity="staircase" data-activity-posters="150880124777005568" data-poster-title="步步高升玩法海报">
+              <summary><span>步步高升</span></summary>
+            </details>
+            <details name="club-activity" data-activity="monopoly" data-activity-posters="150880868309664256" data-poster-title="大富翁玩法海报">
+              <summary><span>大富翁</span></summary>
+            </details>
+            <details name="club-activity" data-activity="menu" data-activity-posters="150880985347522816 150881017475891968" data-poster-title="唐王大人的菜单玩法海报">
+              <summary><span>唐王大人的菜单</span></summary>
+            </details>
+            <details name="club-activity" data-activity="reverse-pacific" data-activity-posters="150880413781328640" data-poster-title="反转环太平洋玩法海报">
+              <summary><span>反转环太平洋</span></summary>
+            </details>
+            <details name="club-activity" data-activity="duo" data-activity-posters="150880232939716864" data-poster-title="男女搭配·干活好累玩法海报">
+              <summary><span>男女搭配·干活好累</span></summary>
+            </details>
+            <details name="club-activity" data-activity="find-guns" data-activity-posters="150879995676328192" data-poster-title="寻枪令玩法海报">
+              <summary><span>寻枪令</span></summary>
+            </details>
+            <details name="club-activity" data-activity="you-pay" data-activity-posters="150880753989714688" data-poster-title="这局你买单玩法海报">
+              <summary><span>这局你买单</span></summary>
+            </details>
+            <details name="club-activity" data-activity="whack-a-mole" data-activity-posters="150880628680688384" data-poster-title="打地鼠玩法海报">
+              <summary><span>打地鼠</span></summary>
+            </details>
+          </div>
+        </section>
+        <section class="activity-group" aria-labelledby="september-updates-title">
+          <h2 id="september-updates-title">9 月 26 日 · 玩法上新</h2>
+          <div class="activity-list">
+            <details name="club-activity" data-activity="september-guns" data-related-product="145507346796249600">
+              <summary><span>你的护不行·枪械版</span><time datetime="2026-09-26">9 月 26 日</time></summary>
+            </details>
+            <details name="club-activity" data-activity="september-brawl" data-related-product="146020455365476608">
+              <summary><span>黑潮爆破陪玩</span><time datetime="2026-09-26">9 月 26 日</time></summary>
+            </details>
+            <details name="club-activity" data-activity="september-fire" data-related-product="144891775088067584">
+              <summary><span>听令开火</span><time datetime="2026-09-26">9 月 26 日</time></summary>
+            </details>
+          </div>
+        </section>
+      </div>
+      <div data-activity-kind="notices" data-activity-period="limited" hidden>
+        <div class="activity-list">
+          <details name="club-activity" data-activity="s12">
+            <summary><span>S12 赛季 3×3 预约</span></summary>
+          </details>
+          <details name="club-activity" data-activity="october-notice">
+            <summary><span>半周年店庆奖池</span><time datetime="2026-10-16">10 月 16 日</time></summary>
+          </details>
+          <details name="club-activity" data-activity="autumn-gift">
+            <summary><span>中秋限定礼物单</span></summary>
+          </details>
+          <details name="club-activity" data-activity="s11">
+            <summary><span>S11 赛季 3×3 预约</span></summary>
+          </details>
+          <details name="club-activity" data-activity="august-gift">
+            <summary><span>8 月周星礼物单</span></summary>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="benefits" data-screen="benefits" aria-labelledby="benefits-title" hidden>
+      <div class="page-heading"><div><h1 id="benefits-title" tabindex="-1">俱乐部福利</h1><p>积分兑换与会员权益</p></div></div>
+      <div class="screen-controls benefit-controls">
+        <nav class="segmented benefit-nav" id="benefit-nav" data-segments="2" aria-label="福利分类">
+          <a href="#recharge" data-benefit-link="recharge">充值福利</a>
+          <a href="#points" data-benefit-link="points">积分福利</a>
+        </nav>
+      </div>
+      <section class="channel-panel benefit-pane" id="points" data-benefit-pane="points" aria-labelledby="points-title">
+        <h2 id="points-title">积分福利</h2>
+        <p class="channel-copy">在 KOOK 9377 签到、在线或通过店铺点单获得积分。</p>
+        <!-- Lucian UX/UI Prompt #187 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#187 -->
+        <div class="reward-ticket">
+          <span class="quick-icon sky"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>
+          <strong class="ticket-copy">每日签到</strong>
+          <span class="ticket-amount"><strong>+5</strong> 积分</span>
+        </div>
+        <dl class="notice-list points-earn">
+          <div><dt>KOOK 在线</dt><dd>每 2 小时 1 积分</dd></div>
+          <div><dt>店铺点单</dt><dd>下单金额每 ¥1 计 1 积分</dd></div>
+          <div><dt>生日消费</dt><dd>当天消费积分双倍</dd></div>
+        </dl>
+        <p class="channel-note">兑换实体礼物后请联系本店客服确认收件信息。收到损坏或错发礼物，请在 24 小时内拍照反馈。虚拟物品由客服安排游戏内交付。</p>
+        <a class="text-action" href="#guide/contact" data-contact-shortcut="service">咨询积分兑换 <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        <div data-kook-posters="points" data-poster-title="积分福利海报" data-images-only></div>
+      </section>
+
+      <section class="channel-panel benefit-pane recharge-panel" id="recharge" data-benefit-pane="recharge" hidden aria-labelledby="recharge-title">
+        <h2 id="recharge-title">充值福利</h2>
+        <p class="channel-copy">一次性预存赠送与累计充值的会员等级分别查看。</p>
+        <section class="info-section">
+          <h3>一次性预存<span class="channel-count">6 档</span></h3>
+          <div class="disclosure-content">
+            <table class="rates-table">
+              <thead><tr><th scope="col">预存（元）</th><th scope="col">到账（元）</th><th scope="col">积分倍率</th></tr></thead>
+              <tbody>
+                <tr><td>3,000</td><td>3,100</td><td>—</td></tr>
+                <tr><td>6,000</td><td>6,250</td><td>—</td></tr>
+                <tr><td>10,000</td><td>10,450</td><td>1.1 倍</td></tr>
+                <tr><td>20,000</td><td>21,000</td><td>1.2 倍</td></tr>
+                <tr><td>50,000</td><td>53,000</td><td>1.3 倍</td></tr>
+                <tr><td>100,000</td><td>107,000</td><td>1.5 倍</td></tr>
+              </tbody>
+            </table>
+            <p class="channel-note">倍率仅适用于表列单笔充值积分。预存赠送金额可优先消费，实付余额、赠送余额和售后赔付分别核对。</p>
+          </div>
+        </section>
+        <section class="info-section">
+          <h3>VIP 等级与下单折扣</h3>
+          <div class="disclosure-content">
+            <table class="rates-table">
+              <thead><tr><th scope="col">等级</th><th scope="col">累充（元）</th><th scope="col">折扣</th><th scope="col" aria-describedby="recharge-coupon-note">月度 9 折券<sup class="note-mark" aria-hidden="true">1</sup></th></tr></thead>
+              <tbody>
+                <tr><td>VIP1</td><td>3,000</td><td>98 折</td><td>—</td></tr>
+                <tr><td>VIP2</td><td>6,000</td><td>97 折</td><td>1 张</td></tr>
+                <tr><td>VIP3</td><td>10,000</td><td>96 折</td><td>2 张</td></tr>
+                <tr><td>VIP4</td><td>20,000</td><td>94 折</td><td>4 张</td></tr>
+                <tr><td>VIP5</td><td>50,000</td><td>92 折</td><td>8 张</td></tr>
+                <tr><td>VIP6</td><td>100,000</td><td>9 折</td><td>—</td></tr>
+              </tbody>
+            </table>
+            <p class="channel-note">单笔充值满 ¥1,000 计入累计充值。优先派单、陪玩赠送与其他权益按对应等级查看。</p>
+          </div>
+        </section>
+        <a class="text-action" href="#guide/contact" data-contact-shortcut="service">咨询充值权益 <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        <div data-kook-posters="recharge" data-poster-title="充值与 VIP 海报"></div>
+        <footer class="section-notes" aria-label="充值福利注释">
+          <ol><li id="recharge-coupon-note"><strong>下单优惠券</strong>当月累计实付消费超过 ¥500 后可用，恰好 ¥500 时不可用。</li></ol>
+        </footer>
+      </section>
+    </section>
+
+    <section class="page" id="guide" data-screen="guide" aria-labelledby="service-title" hidden>
+      <div class="page-heading"><div><h1 id="service-title" tabindex="-1">俱乐部服务</h1><p>点单、客服与售后</p></div></div>
+      <section class="guide" id="service-contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" tabindex="-1">客服与点单</h2>
+        <div id="service-channels"></div>
+      </section>
+      <section class="guide" id="order-guide" aria-labelledby="guide-title">
+        <h2 id="guide-title" tabindex="-1">点单须知</h2>
+        <div data-kook-posters="order" data-poster-preview="lazy" data-poster-title="点单须知"></div>
+      </section>
+      <section class="guide" id="aftercare-guide" aria-labelledby="aftercare-title">
+        <h2 id="aftercare-title" tabindex="-1">售后保障</h2>
+        <div data-kook-posters="aftercare" data-poster-preview="lazy" data-poster-title="售后保障"></div>
+      </section>
+    </section>
+    <noscript><p class="channel-note">请启用 JavaScript 后浏览完整玩法与价目。</p></noscript>
+    <footer class="site-registration"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">鲁ICP备2026075229号</a></footer>
+  </main>
+
+  <!-- Lucian UX/UI Prompt #039 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#039 -->
+  <nav class="app-dock" id="app-dock" aria-label="底部导航">
+    <a href="#home" data-dock="home" aria-current="page"><span class="dock-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>首页</a>
+    <a href="#catalog" data-dock="catalog"><span class="dock-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>商品</a>
+    <a href="#updates" data-dock="updates"><span class="dock-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>公告</a>
+    <a href="#recharge" data-dock="benefits"><span class="dock-icon"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>福利</a>
+    <a href="#guide" data-dock="guide"><span class="dock-icon"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></span>服务</a>
+  </nav>
+
+  <dialog class="sheet welcome-sheet" id="welcome-offers" aria-labelledby="welcome-title">
+    <h2 class="sr-only" id="welcome-title" tabindex="-1" autofocus>常驻活动，第 1 页，共 2 页</h2>
+    <div class="welcome-content" id="welcome-art" role="region" aria-label="海报内容，可上下滚动" tabindex="0">
+      <div data-kook-posters="evergreen" data-poster-preview="eager" data-poster-title="常驻活动海报"></div>
+    </div>
+    <form class="sheet-footer" method="dialog">
+      <button type="button" class="primary-button" id="welcome-next">下一页</button>
+      <button type="submit" class="primary-button" id="welcome-continue" hidden>继续浏览</button>
+    </form>
+  </dialog>
+
+  <!-- Lucian UX/UI Prompt #336 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#336 -->
+  <dialog class="sheet details-sheet" id="detail-sheet" aria-labelledby="detail-title">
+    <div class="sheet-header">
+      <button type="button" class="sheet-grip" id="sheet-grip" aria-label="调整详情高度" aria-controls="detail-scroll"><span></span></button>
+      <form method="dialog"><button type="submit" class="icon-button sheet-close" aria-label="关闭详情" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      <div class="detail-identity">
+        <button class="detail-cover" id="detail-cover-button" type="button" aria-label="放大商品封面" aria-haspopup="dialog" hidden>
+          <img id="detail-cover" width="408" height="230" alt="" decoding="async">
+        </button>
+        <div class="detail-heading-copy">
+          <h2 id="detail-title" tabindex="-1"></h2>
+          <p class="detail-meta" id="detail-meta"></p>
+          <p class="product-detail-price" id="detail-value" hidden></p>
+        </div>
+      </div>
+    </div>
+    <div id="product-versions" hidden></div>
+    <nav class="product-jumps" id="product-jumps" aria-label="商品详情目录" hidden>
+      <button type="button" aria-controls="product-how">玩法说明</button>
+      <button type="button" aria-controls="product-prices">价目海报</button>
+      <button type="button" aria-controls="product-order">下单须知</button>
+    </nav>
+    <div class="sheet-scroll" id="detail-scroll" tabindex="0" aria-label="详情内容"></div>
+    <div class="sheet-footer" id="detail-footer"></div>
+  </dialog>
+
+  <dialog class="sheet contact-sheet" id="contact-sheet" aria-labelledby="contact-title">
+    <header class="search-header">
+      <h2 id="contact-title" tabindex="-1" autofocus>客服与点单</h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="关闭接待方式"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </header>
+    <div class="contact-scroll">
+      <div class="contact-product" id="contact-product" hidden>
+        <div><strong id="contact-product-name"></strong><p id="contact-product-version"></p></div>
+        <button type="button" class="secondary-button" id="copy-product">复制商品信息</button>
+        <p class="copy-feedback" id="copy-feedback" role="status"></p>
+      </div>
+      <div id="contact-options"></div>
+    </div>
+  </dialog>
+
+  <!-- Lucian UX/UI Prompt #046 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#046 -->
+  <dialog class="sheet search-sheet" id="search-sheet" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">搜索俱乐部内容</h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="关闭搜索"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </div>
+    <div class="search-field">
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" id="club-search" role="combobox" aria-label="搜索玩法或俱乐部服务" aria-controls="search-results" aria-expanded="true" aria-autocomplete="list" placeholder="例如 保险柜、手游、积分" autocomplete="off" autofocus>
+      <button type="button" class="search-clear" id="search-clear" aria-label="清空搜索" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p class="search-status" id="search-status" role="status"></p>
+    <div id="search-results" class="search-results" role="listbox" aria-label="搜索结果"></div>
+  </dialog>
+
+  <!-- Lucian UX/UI Prompt #061 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#061 -->
+  <dialog class="poster-viewer" id="poster-viewer" aria-labelledby="poster-viewer-title">
+    <header class="poster-viewer-bar">
+      <h2 id="poster-viewer-title"></h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="关闭海报" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </header>
+    <div class="poster-frame" id="poster-frame" tabindex="0" aria-label="海报图，可滚动浏览">
+      <button type="button" class="poster-zoom-image" id="poster-zoom" aria-label="放大海报" aria-pressed="false"><img id="poster-viewer-image" alt=""></button>
+    </div>
+  </dialog>
+</body>
+</html>
