@@ -60,16 +60,24 @@ function readPost(platform, mode, channel, [sourceId, title, tag, cover, attachm
     note: verified ? quote[2] || '' : '', verified: Boolean(verified),
   };
   const edition = currentEdition(entry);
+  if (edition?.revisedPoster) {
+    // 保留原帖路径用于识别版次，展示本店修订后的价目图。
+    const original = posters.find(row => row[4].endsWith('/' + edition.art));
+    entry.posters = [[...edition.revisedPoster, original[3], original[4]]];
+  }
   if (edition?.listingName) {
     const prices = selectableRates(edition.tables).map(option => option.value);
     entry.price = '¥' + numberFormat.format(Math.min(...prices)) + ' 起';
     entry.note = edition.posterNote;
   }
   if (edition?.priceLabel) entry.price = edition.priceLabel;
+  const posterMismatch = verified && id === '142258116392649216';
+  entry.consultOnly = Boolean(edition?.consultOnly || posterMismatch);
+  if (entry.consultOnly) entry.price = '暂停新购';
   const [summary, orderNote, cardCaption] = verified ? clubPlayGuides[familyName(entry)] || [] : [];
   return { ...entry, ...classifyOrder(entry), summary, orderNote, cardCaption,
     rules: verified ? rulesByArtwork[quote[0]] : undefined,
-    posterMismatch: verified && id === '142258116392649216' };
+    posterMismatch };
 }
 
 const catalogEntries = Object.entries(kookPriceGroups).flatMap(([platform, groups]) =>

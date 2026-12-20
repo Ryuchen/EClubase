@@ -74,7 +74,7 @@ function openContact(productKey, trigger) {
   if (contactSheet.open) return;
   const product = variantByKey.get(productKey);
   document.getElementById('contact-product').hidden = !product;
-  document.getElementById('contact-title').textContent = product ? '咨询与点单' : '点单方式';
+  document.getElementById('contact-title').textContent = product?.consultOnly ? '仅咨询与查单' : product ? '咨询与点单' : '点单方式';
   currentProductSummary = '';
   copyFeedback.textContent = '';
   if (product) {

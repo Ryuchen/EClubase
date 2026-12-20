@@ -627,10 +627,10 @@ function openProduct(key, { mode, tier, focusFilter } = {}) {
   const selected = options.find(option => option.key === tier) || options[0];
   const filters = versionPicker(entry, mode, options, selected);
   const context = productContext(entry, mode);
-  const price = selected?.price || entry.price;
+  const price = entry.consultOnly ? entry.price : selected?.price || entry.price;
   const content = document.createDocumentFragment();
   content.append(productGuideContent(entry, options, selected), productPriceContent(entry), productOrderContent(entry, tables, selected));
-  const contact = elementWithText('button', 'primary-button', '咨询与点单');
+  const contact = elementWithText('button', 'primary-button', entry.consultOnly ? '仅咨询与查单' : '咨询与点单');
   contact.type = 'button';
   contact.dataset.openContact = 'order';
   contact.dataset.productKey = versionKey(entry);
