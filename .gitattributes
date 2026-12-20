@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 保留交付 CSV 的原始换行，包括多行单元格。
+exports/**/*.csv -text whitespace=cr-at-eol

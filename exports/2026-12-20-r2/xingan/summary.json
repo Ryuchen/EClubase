@@ -1,0 +1,1038 @@
+{
+  "store": "xingan",
+  "brand": "兴安电竞",
+  "game": "三角洲行动",
+  "rules_version": "2026-12-20-r2",
+  "review_required": true,
+  "notices": [
+    {
+      "code": "xingan-general",
+      "title": "兴安电竞用户点单总则",
+      "content": "付款前先确认游戏端、难度、地图、人数、套餐总价和完成条件。有几项目标时，要说清是全部完成，还是完成其中一项就可以。已购订单按当时的约定履行，原先承诺的更高保障继续有效。",
+      "kind": "ORDER_RULES",
+      "parent": null,
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/制度审阅/用户点单总则.md",
+        "section": "一 总纲",
+        "sha256": "e5b229e4e1979154c1ace1b7048e838322ef8598bacd3126acef76d565ca32a5"
+      }
+    },
+    {
+      "code": "xingan-guard-pc",
+      "title": "兴安电竞三角洲行动护航单点单须知（端游）",
+      "content": "端游护航按约定的物资、撤离、击杀或其他目标结单。买了固定目标，打满一小时还没达标就不能只按时间结单。",
+      "kind": "ORDER_RULES",
+      "parent": "xingan-general",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/制度审阅/护航单点单须知_端游.md",
+        "section": "一 总纲",
+        "sha256": "66bd9c5906d6c8c1ec0d399a4e10dbb8540c61889360769526f179076afab759"
+      }
+    },
+    {
+      "code": "xingan-guard-mobile",
+      "title": "兴安电竞三角洲行动护航单点单须知（手游）",
+      "content": "手游护航先看难度和地图，再看当局带出的物资是否超过门槛。双陪都倒地时，先判断带出是否达标，再按老板后续的击杀数计算能计入多少。",
+      "kind": "ORDER_RULES",
+      "parent": "xingan-general",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/制度审阅/护航单点单须知_手游.md",
+        "section": "一 总纲",
+        "sha256": "17016cb50cadd2d425d0a06d1a72e9ca71b836d2a8a4df3b7c143a2815e0d519"
+      }
+    },
+    {
+      "code": "xingan-companion-pc",
+      "title": "兴安电竞三角洲行动陪玩单点单须知（端游）",
+      "content": "常规端游双陪选大师、王者、传奇或荣耀时，先看这局的击杀数是否达标。达标后，老板在这局二倒前的存活时间都算。未达标的这局不计时。",
+      "kind": "ORDER_RULES",
+      "parent": "xingan-general",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/制度审阅/陪玩单点单须知_端游.md",
+        "section": "一 总纲",
+        "sha256": "ac9ca21e83ba1e3b064c9bb79d0a04cae918f5fbb8670dcb5a83febb8e838cb9"
+      }
+    },
+    {
+      "code": "xingan-companion-mobile",
+      "title": "兴安电竞三角洲行动陪玩单点单须知（手游）",
+      "content": "常规手游陪玩只计算老板在对局里实际存活的时间，配装、匹配和等待都不计时。选双陪时，先确认物资或击杀目标。",
+      "kind": "ORDER_RULES",
+      "parent": "xingan-general",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/制度审阅/陪玩单点单须知_手游.md",
+        "section": "一 总纲",
+        "sha256": "f92feab27500218fb6d817c2a431b873c87609cb1ca3e86cbf0cd538d067216e"
+      }
+    }
+  ],
+  "gameplays": [
+    {
+      "code": "xingan-df-s12-glimmer-safe-box",
+      "name": "S12微光3×3安全箱",
+      "subtitle": "先选代做还是一起做任务。代做还要确认是否包战损、完成期限，以及适用预约价还是常规价。",
+      "category": "任务代肝与陪做",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/S12微光3×3安全箱.md",
+        "section": "一 总纲",
+        "sha256": "873da9569b10e7b68ed6fe465836c54f87758f40ae41f40b7dcf73f23472bf46"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-77cd1bd2f1ca",
+      "name": "周年庆限定红-代做代肝",
+      "subtitle": "由陪玩代做所选任务。先核对任务进度、前置条件和完成时间。想自己一起玩的请选双护陪做。",
+      "category": "任务代肝与陪做",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/周年庆限定红-代做代肝.md",
+        "section": "一 总纲",
+        "sha256": "4f242db1e478988fc81b22f3703b7e65dd6c536b547356cb8c388009a4b808d4"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-945592a4bbe3",
+      "name": "德穆兰任务单",
+      "subtitle": "先选代做或陪做，再确认要解锁的称号或任务。按时陪做和整套代做的目标、装备与战损约定不同。",
+      "category": "任务代肝与陪做",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/德穆兰任务单.md",
+        "section": "一 总纲",
+        "sha256": "7a8b057c157fbcb94fd4e42815d557f70764d2381b9e9599fca072c1bb25c788"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-runner-department-xingan",
+      "name": "跑刀与部门任务",
+      "subtitle": "先确认要补的物资、部门等级或任务进度，再选对应套餐。预计用时只供参考。",
+      "category": "任务代肝与陪做",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/跑刀与部门任务.md",
+        "section": "一 总纲",
+        "sha256": "34d05f1c6ef64fbb84185207f340686b9079663faa635b4a2822103d5ce07b83"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-1d0113c8c183",
+      "name": "体验单",
+      "subtitle": "新客专享按三角洲 UID 限购一次，每日档按天计算。两种都不用办会员，选好游戏端和难度再查保底。",
+      "category": "体验单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/体验单.md",
+        "section": "一 总纲",
+        "sha256": "9bf623e056cc5f73e2a77b0a64af793330998255fe39d6eeb9ba14bc65dd8627"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-66bfd1a428ec",
+      "name": "嘉豪物资单",
+      "subtitle": "这单既要带够物资，也要在规定时间内清图。只拿够物资，还要完成清图任务。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/嘉豪物资单.md",
+        "section": "一 总纲",
+        "sha256": "396e18a2f0c86a7bdba6b38b08a9bbe22239d1618353aacdd782a60a2404e1fc"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-7a14cf033251",
+      "name": "塔主大人单",
+      "subtitle": "在绝密巴克什开卡、搜保险。成功撤离后先记开卡和搜索次数，再看击杀数和收益是否达到累计物资的要求。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/塔主大人单.md",
+        "section": "一 总纲",
+        "sha256": "a4e5816f2cd4ea09e37f08b91ab648ce0cdeaf8250d0fbc3620df273fb8ba035"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-2ded4c0b4c1b",
+      "name": "常规沙保单",
+      "subtitle": "按套餐累计搜索沙色保险的次数。物资已经拿够、次数还差，就继续完成剩下的次数。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/常规沙保单.md",
+        "section": "一 总纲",
+        "sha256": "b85dcef8945915db8d28a249125920bdf4cd052f03905887c8f9c99a8bb44673"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-0dbb5ffd14f6",
+      "name": "常规物资单",
+      "subtitle": "把各局符合条件的物资加起来，达到所选档位的目标。下单前先看这档对撤离和击杀有没有额外要求。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/常规物资单.md",
+        "section": "一 总纲",
+        "sha256": "5e47ab0f11199934b11aebf89c723e9fedca0818a619dc983f3bcb62df62a00f"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-266f3b707abb",
+      "name": "沙保连连看",
+      "subtitle": "每局要同时满足搜索、撤离和物资要求才算一次。累计档可以分开完成，连续档要连着达标。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/沙保连连看.md",
+        "section": "一 总纲",
+        "sha256": "4bb5e54dd3bba65f3eda35900d06a55edc728a4bfbbe831eaa06178d30ed7956"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-8973f9c68df2",
+      "name": "物资对赌单",
+      "subtitle": "要在一局里成功撤离，带出的物资必须超过目标。刚好到线还要继续打，不能把几局凑在一起。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/物资对赌单.md",
+        "section": "一 总纲",
+        "sha256": "9e49c862a415ffa1db8f8f1c53f0ced31f1370a8409e27a70f10c0492f2d2924"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-e20fd6eb5954",
+      "name": "物资银行单",
+      "subtitle": "在约定局数内打够物资。超过局数还没打够，整单只追加一次保底。另买的加仓单独算。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/物资银行单.md",
+        "section": "一 总纲",
+        "sha256": "c32acdf132f58bd8f311f91152c96d12b0f16e3d41ca062aeedde93b06acee96"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-ca13f8de00fb",
+      "name": "累计撤离单",
+      "subtitle": "既要达到有效撤离次数，也要带够约定物资。下单时先选地图，再核对每次撤离的要求。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/累计撤离单.md",
+        "section": "一 总纲",
+        "sha256": "e10635b63ded0ac1c39a811402a4f6f4865188cf4334aa06d7f717d94e061605"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-47af6b8bba7e",
+      "name": "超额累计单",
+      "subtitle": "每局成功撤离后，先扣掉这张地图的起算额，只把超出的部分加到任务进度里。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/超额累计单.md",
+        "section": "一 总纲",
+        "sha256": "c0f311ba0d006919c5daedcc0fbf9768f7570ad6ecabbe730dff0e732cc7e00d"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-f8f20d2a74fa",
+      "name": "限时清图单",
+      "subtitle": "在规定时间内清图并撤离。要看这局是否达标，单局的物资门槛不能当作整单保底。",
+      "category": "常规单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/限时清图单.md",
+        "section": "一 总纲",
+        "sha256": "f6ef290fb86180a977088ea449666379f317c02f51b95f2050a77f4869d05ee2"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-8289326d0531",
+      "name": "一命通关",
+      "subtitle": "端游绝密套餐要按顺序过五关。每关看当局撤离和带出物资，整单保底另算。基础版和进阶版退关条件不同。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/一命通关.md",
+        "section": "一 总纲",
+        "sha256": "be0cc99ea5d0b9f2e9f280deb10d66f91de53cb823241a0f12d68d571920c4fd"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-03925177e8f1",
+      "name": "不服单挑",
+      "subtitle": "整单有一次单挑，七局四胜。单挑结果会影响游戏内物资目标，追加的物资不用另付现金。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/不服单挑.md",
+        "section": "一 总纲",
+        "sha256": "8a68105f5e01f7421a1d638b931c797c06f7ff4a2e978d2f2b695565e319feb3"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-c3a9c5db24b9",
+      "name": "九九归一",
+      "subtitle": "开局选定一种小金，成功撤离后累计带出同款 9 个，还要打满基础保底。哪些容器算数、能否用赖子抵扣，按所选档位执行。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/九九归一.md",
+        "section": "一 总纲",
+        "sha256": "3f3f19e04468e4eaeddffd2e31f0ce353453f1dadc86837d987f26aa53acc3e7"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-70bf5b5c342f",
+      "name": "你的护不行-左轮版",
+      "subtitle": "成功撤离后，每局最多取价值最高的三把合格左轮计分。积分和物资都要达标。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/你的护不行-左轮版.md",
+        "section": "一 总纲",
+        "sha256": "e1f762827f8e1b4e23cb2ede7c5cc486ae67dc7eb4dd128de631695836d6d9c6"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-f61b1100cf92",
+      "name": "你的护不行-枪械版",
+      "subtitle": "按套餐收集指定枪械。下单时先确认型号和改装要求，普通枪不能代替约好的满改枪。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/你的护不行-枪械版.md",
+        "section": "一 总纲",
+        "sha256": "aafe75189e0a4f9ef004101bd4168aa144169f8e9934e954e8430a3f71d74fc3"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-c017a0bc0d35",
+      "name": "你的护不行-狗牌版",
+      "subtitle": "按狗牌对应的装备价值计分。先核对击杀人和撤离结果，再分别算狗牌分数和物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/你的护不行-狗牌版.md",
+        "section": "一 总纲",
+        "sha256": "8fdb7e429ca1f1d99f25545f9d60371ccf43bbebbbd1855aa224a9050ee90e6a"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-82d507188401",
+      "name": "利滚利",
+      "subtitle": "按轮次收集金色和红色物品。每轮核对格数、物资和下一轮的目标，撤离失败时按本档规则算抵扣。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/利滚利.md",
+        "section": "一 总纲",
+        "sha256": "2c8ee3e0eec8354943ec5dde19aeb67e684d0e0320d3f0f1f14b85383c731447"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-83a52d54fa8a",
+      "name": "剩饭单",
+      "subtitle": "老板先拿需要的物资，再看陪玩拿走的剩余物资里有多少能计入任务。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/剩饭单.md",
+        "section": "一 总纲",
+        "sha256": "f15753dbfffdcb35bde0f9f7f7aa4f5337a84de7900138e80a8e2e6dbbb94752"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-7ac4292917d3",
+      "name": "变废为宝",
+      "subtitle": "先装包称重，再按每局的结果减负重。负重降到零后，如果物资还没打够，就继续补物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/变废为宝.md",
+        "section": "一 总纲",
+        "sha256": "fb37ec168f198e9ace6ba44c6d0f8205c6b4658ad3a400557eec43ff32d39ceb"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-f6e8765356a2",
+      "name": "听令开火",
+      "subtitle": "先按套餐选挑战项目，再打物资。挑战失败会增加要补的物资，同一次追加只算一次。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/听令开火.md",
+        "section": "一 总纲",
+        "sha256": "e59bcaf65e9c3eb66940b9bd59941ee3a40be9a4601cccb185345cfc322239b7"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-xa-web-monopoly-20261027",
+      "name": "大富翁",
+      "subtitle": "跟着棋盘走，按落点完成任务。到达终点时还要打满当时的保底，途中目标可能会变。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/大富翁.md",
+        "section": "一 总纲",
+        "sha256": "88186d2a1a7f0de6292775824f94bc98a245d4168f11fd35c5fcf1ef0946e61e"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-xingan-gun-hunt",
+      "name": "寻枪令",
+      "subtitle": "按档位收集枪械，同时累计物资。连续四次撤离失败要重新收枪，已经交付的物资保留。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/寻枪令.md",
+        "section": "一 总纲",
+        "sha256": "36a3dc72aaf2148086998fc85b29c253e874feb13665ce57771b2d1fa8048c68"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-2b708729e53e",
+      "name": "小小巨人-清图版",
+      "subtitle": "按清图用时和击杀结果计算扣血。先看所选难度的清图要求，再看本局能扣多少血。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/小小巨人-清图版.md",
+        "section": "一 总纲",
+        "sha256": "6a9a9e281152499848b4347cb4fd4b08e3862043558d230d3d18f0b3b2ad18cc"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-cefd6421e712",
+      "name": "小小巨人-物资版",
+      "subtitle": "按每局撤离时带出的物资算血量变化。成功撤离但物资少，和撤离失败的算法不同。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/小小巨人-物资版.md",
+        "section": "一 总纲",
+        "sha256": "cb41bc807fd67af08ebee224ba9fbf7d745aeb986b52e0f7bc6aead3f7227b52"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-xa-web-lucky-20261027",
+      "name": "幸运骰子单",
+      "subtitle": "老板先掷骰定列，陪玩或客服再掷骰定行。两次点数在表里的交叉格，就是这单的基础保底。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/幸运骰子单.md",
+        "section": "一 总纲",
+        "sha256": "a6e9f84defb8fbf16ca4c9bbbc775e81a8c662e36697dbb7f80193ec9f095328"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-e428ba08c58f",
+      "name": "我不是药神",
+      "subtitle": "成功撤离后，无队标的血药按剩余耐久累计。血药和基础物资都要达到套餐目标。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/我不是药神.md",
+        "section": "一 总纲",
+        "sha256": "87f72c1207701e1b43498f7b831f82704e9f483df6bf23bd1974cd412f62bfe3"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-d59a45fe36c8",
+      "name": "我要上大学",
+      "subtitle": "选好院校后按任务攒毕业分。毕业分够了还要看基础物资，两个目标都完成才结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/我要上大学.md",
+        "section": "一 总纲",
+        "sha256": "88af0b030f0cc5db83f5efab0b6edd93ed6c80b496f6b5516a3fdffeb7c8a800"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-eca9c65c524d",
+      "name": "打空100M",
+      "subtitle": "这单看弹药消耗和撤离率。陪玩打掉的弹药价值不能算作老板收到的物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/打空100M.md",
+        "section": "一 总纲",
+        "sha256": "2d7ffdfbf1d6c011fc099836ee97e466208ca1a197366efa64710667b7337b9f"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-ca77adcaf457",
+      "name": "拔萝卜",
+      "subtitle": "萝卜数量和带出的物资分开算。有些对局可以记萝卜，但物资不计入保底。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/拔萝卜.md",
+        "section": "一 总纲",
+        "sha256": "c6259af1536a913503e8a1067d74e970443d6e924927e5abffaaa46f652efceb"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-2c398de8c46c",
+      "name": "撬开BOSS的保险柜",
+      "subtitle": "同一局完成保险柜任务、成功撤离，带出物资还要超过 800w。刚好 800w 不算，每局最多记一次。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/撬开BOSS的保险柜.md",
+        "section": "一 总纲",
+        "sha256": "22d71187c93fac5bedcc1c9a8c260e767aa3a756666743c23e63d43296d57987"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-0c88a63a5f10",
+      "name": "杀人如麻",
+      "subtitle": "按套餐累计有效击杀。先看这局是否满足计数条件，再核对连续失败对进度和换人的影响。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/杀人如麻.md",
+        "section": "一 总纲",
+        "sha256": "6bd7149ee2e3c6eb40eef86b80e498fbe2899e69d168a92a3b3edaaf324db5f4"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-36601eb8f4e2",
+      "name": "极星守望入侵玩法",
+      "subtitle": "先选任务编号，再核对当局带出要求和整单目标。不同编号的击杀、追加和结单条件分别算。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/极星守望入侵玩法.md",
+        "section": "一 总纲",
+        "sha256": "d9411a3263e426e3933a2be7fc835303c2eb025e3511166a3680b722a2f74f2e"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-c0a0987aa205",
+      "name": "止痛药大王",
+      "subtitle": "按套餐收集止痛药，同时完成基础物资目标。下单前先核对哪些药能算、每局怎么记数。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/止痛药大王.md",
+        "section": "一 总纲",
+        "sha256": "ec174fb0606e5b557a2c4ffb76c1fb5de0f2337502c52a460d8141c126bb8aea"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-8f8f2041c05b",
+      "name": "法外狂徒",
+      "subtitle": "物资和击杀都要达标。还需击杀多少人会随对局结果变化，按调整后的目标结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/法外狂徒.md",
+        "section": "一 总纲",
+        "sha256": "ea58f280b1d907dac9eace02f2fd5d31625841b236817f2d9919ebd3b6b1acc9"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-aef2af262f7d",
+      "name": "渡鸦路灯限时趣味单",
+      "subtitle": "在不同路灯兑换物品，成功撤离才计次数。「多多益善」要在同一局完成，不能跨局凑数。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/渡鸦路灯限时趣味单.md",
+        "section": "一 总纲",
+        "sha256": "18013414200bb53d6e7b7ebb5be8e1baa7e67d43ff7c97adab4e4c3037160979"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-ee349c742073",
+      "name": "炫彩海克斯",
+      "subtitle": "一共抽三次海克斯，每打完一局可以再抽下一次。任务完成、保底也打满才结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/炫彩海克斯.md",
+        "section": "一 总纲",
+        "sha256": "8ed83d763d3e0df69d1d1bbd5f87b2cb89a063d057c3eee4f7bd5ba2db420a5d"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-050291f3bdfc",
+      "name": "熬鹰单",
+      "subtitle": "同时看约定时长和物资进度。下单前确认可选时长，提前结束时要分清是谁提出的、还差哪些服务。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/熬鹰单.md",
+        "section": "一 总纲",
+        "sha256": "7d5ffb6e861011a5e10ee7960f0d6d8ae26e91593fc35fcfdedfecfed31e7a28"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-2602681c506d",
+      "name": "狗牌收集者",
+      "subtitle": "要有六次有效撤离，每次收齐四枚狗牌。只在一局里拿到二十四枚也不能直接结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/狗牌收集者.md",
+        "section": "一 总纲",
+        "sha256": "78e5a05fc48dba42349de3f1253cc3f8144ca1bbe790305a0772c60223416aef"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-1488c6f15409",
+      "name": "环太平洋",
+      "subtitle": "按套餐从不同出生点出发并达标撤离。同一个点只算一次，另外还要打满基础保底。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/环太平洋.md",
+        "section": "一 总纲",
+        "sha256": "0b2cd3854f9e3f0655b3874197a7484d9b5d11a34f0cdadb662671379c5a4e1c"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-667941c4ae06",
+      "name": "盲盒猜猜乐",
+      "subtitle": "按当局复活点做任务，完成任务、打满保底才结单。预言家另购，手游主档和加购暂停新购。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/盲盒猜猜乐.md",
+        "section": "一 总纲",
+        "sha256": "621195fc6d2221affd6d7091adb0df90e800623f0c9293b2ebb032b10a5f0576"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-a7eb45b1aff7",
+      "name": "童趣跳房子",
+      "subtitle": "按路线从下往上逐格挑战。遇到双任务格，两项必须在同一局完成。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/童趣跳房子.md",
+        "section": "一 总纲",
+        "sha256": "53783a461cbf6fe1508ab7758d8dfd1f2ce6535b1b72ed0e612bfd744a19f3b6"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-bce3978499b5",
+      "name": "血包兑保底",
+      "subtitle": "按每名陪玩实际使用的血包耐久换算任务进度，再把两人的进度相加。进度和实际拿到的物资分开算。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/血包兑保底.md",
+        "section": "一 总纲",
+        "sha256": "3a7d5fc612a0ac8c7f512a59a80961eb1f6f69bb560aadb146f3fa3eca3db1ae"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-7fe024120375",
+      "name": "赛龙舟",
+      "subtitle": "老板和陪玩各划一条船，完成任务往前走。先到终点的一方获胜，机密和绝密的奖励不同。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/赛龙舟.md",
+        "section": "一 总纲",
+        "sha256": "033ee30b05f252f3c40a054cb4a76e0c3636ab7130287092c185ffb3410bb750"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-e1f7838f3bff",
+      "name": "超级雇佣兵",
+      "subtitle": "先打再按有效盒子计费。开局前确认难度和余额要求，结单时把盒子费用和失败补偿分开算。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/超级雇佣兵.md",
+        "section": "一 总纲",
+        "sha256": "e383e26518615ca59e9882d3c598e4c2734f2f2f3d065f50e3ac3fc0d65819ed"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-your-treat",
+      "name": "这局你买单",
+      "subtitle": "按选定的饭卡和当局结果计算物资目标。开卡追加和撤离失败追加分开算。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/这局你买单.md",
+        "section": "一 总纲",
+        "sha256": "b9b62bed7d727c88fc6e66d73935a80f44ec0ddaab6b9e44ac26cf5caf8f7ecd"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-2ac70ae66dbe",
+      "name": "金弹收集者",
+      "subtitle": "按所选档位收集子弹，同时打满基础物资。下单前确认弹种、数量和哪些情况可以抵扣。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/金弹收集者.md",
+        "section": "一 总纲",
+        "sha256": "6b64d8129116f690522ed0a261622f28d7d2a6d3fb03e54d7c9e0f54a1fa1028"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-xa-web-flight-20261027",
+      "name": "飞行棋大作战",
+      "subtitle": "成功撤离带出的红色物品可以换掷骰机会。所选飞机全部到达或越过终点后，由老板确认结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/飞行棋大作战.md",
+        "section": "一 总纲",
+        "sha256": "67fa4d299b25031c76e24e2142d7919bd17319d1adfb5ba0f409d65134f589ee"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-dd28efee8af5",
+      "name": "黄金矿工-常规版",
+      "subtitle": "按金色和红色物品占用的格数算进度。每格算多少、途中收获算不算，要看游戏端、难度和套餐。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/黄金矿工-常规版.md",
+        "section": "一 总纲",
+        "sha256": "0641407c36e8e43e97cae6bc5d182c6b35b5e3383393f1376031073b5cf27316"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-9aba78a8117a",
+      "name": "黑洞遨游",
+      "subtitle": "先选黑洞出生点。每局根据实际出生点、撤离结果和收益记进度，没计进度的物资仍归老板。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/黑洞遨游.md",
+        "section": "一 总纲",
+        "sha256": "2a38e6cc53b0ed83ac97e049c293a48304460422260dc6817974b0908c1e3f05"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-088349c7b510",
+      "name": "限时保底单",
+      "subtitle": "按所选难度和档位约定物资目标。「限时」指活动，单凭名称不能确定每单要打多久。",
+      "category": "限时活动",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/限时保底单.md",
+        "section": "一 总纲",
+        "sha256": "31749cff0959658ca18ab89c8a60128e151048994fe4cf11837d8844ac19e835"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-aedd291623ac",
+      "name": "周年庆限定红-双护陪做",
+      "subtitle": "这页是双护陪做，两名陪玩和老板一起做任务。先确认任务前置条件、时间和中途能否换人。需要代做的请另选代做套餐。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/周年庆限定红.md",
+        "section": "一 总纲",
+        "sha256": "3ef536093683317553a7eedea9143e5dbbf9a6002deb9b4ea9dca73ad4e99d99"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-729e1ad6f3e2",
+      "name": "咱俩练练单",
+      "subtitle": "老板和陪玩单挑，七局四胜。每天每人限一单，下单和实际游玩要用同一个账号。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/咱俩练练单.md",
+        "section": "一 总纲",
+        "sha256": "0d5f6e0524d68df8f606cbd2de0438edde133d4e8aa9b582765ee22018122ab1"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-65f9ab1441de",
+      "name": "常规陪玩-手游",
+      "subtitle": "手游按局内有效存活时间计时。选技术陪玩时，先约好物资或击杀目标，以及没完成时怎么补。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/常规陪玩-手游.md",
+        "section": "一 总纲",
+        "sha256": "98a68e3b09ad7be84ad570aa9c5faed89b35aee291215751c37fcb6737220ac9"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-87aa101379ea",
+      "name": "常规陪玩-端游",
+      "subtitle": "先选单陪或双陪，再选档位。双陪按对应档位的击杀要求计算有效时间，物资和击杀目标按购买内容核对。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/常规陪玩-端游.md",
+        "section": "一 总纲",
+        "sha256": "b640915ad9f8b93440d06dad651ecc43956e8df2b5a978ea4115c3cb68f14ad1"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-606718c9a63e",
+      "name": "甜蜜教学单",
+      "subtitle": "按小时安排端游教学。教学时长、击杀带来的追加物资和装备费用分别计算。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/甜蜜教学单.md",
+        "section": "一 总纲",
+        "sha256": "4d18be39c934bf317d2211b686595429a8d7ebd7c6fa2f6e64a14b50498e19ce"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-5cda560d388a",
+      "name": "表现计费陪玩",
+      "subtitle": "暂不接新单。端游双陪按实际表现收费，每 60 分钟整队最多 500 元，不足一小时按有效秒数折算。零基础费不等于整单免费。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/白嫖陪玩.md",
+        "section": "一 总纲",
+        "sha256": "145889747e76196df89a85f06724c347eca61996c89514ea23ac65d842d90577"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-9e28f540fd75",
+      "name": "钓鱼陪玩",
+      "subtitle": "按时间陪老板钓鱼，鱼归老板。撤离失败时单陪照常计时，双陪不计这段时间。",
+      "category": "陪玩单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/钓鱼陪玩.md",
+        "section": "一 总纲",
+        "sha256": "fdd1e36b9532d3f6cf8f5daefd35df030ff22b27d2ad096bfb77b804f460486c"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "xingan-df-d067bebbe961",
+      "name": "黑潮爆破陪玩",
+      "subtitle": "可以按小时或按局购买。先确认单陪还是双陪，再看对应的技术目标和未完成时的处理办法。",
+      "category": "黑潮爆破",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/黑潮爆破陪玩.md",
+        "section": "一 总纲",
+        "sha256": "6ce0457bee5d62847befed42d7c71d5e72e5f187c1c52b0e91954f7190c2b95f"
+      },
+      "notice": "xingan-general",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    }
+  ],
+  "aftersale_only": [
+    {
+      "code": "xingan-df-d778b416d791",
+      "name": "黄金矿工-钓鱼版",
+      "subtitle": "这款玩法暂时不接新单。已经购买的订单仍按当时的约定处理，未完成的服务或补偿请联系原单客服。",
+      "category": "趣味单",
+      "source": {
+        "path": "10_客户服务/公开规范/服务手册/黄金矿工-钓鱼版.md",
+        "section": "一 总纲",
+        "sha256": "854076f48453c7f13863d58173a2504317bd7a77bc481bad7cc39b39b29fc922"
+      },
+      "notice": "xingan-general",
+      "source_status": "temporarily_delisted",
+      "availability": "仅核原单",
+      "is_active": false
+    }
+  ]
+}

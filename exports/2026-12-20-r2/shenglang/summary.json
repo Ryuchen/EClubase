@@ -1,0 +1,778 @@
+{
+  "store": "shenglang",
+  "brand": "声浪电竞",
+  "game": "三角洲行动",
+  "rules_version": "2026-12-20-r2",
+  "review_required": true,
+  "notices": [
+    {
+      "code": "shenglang-general",
+      "title": "通用下单须知",
+      "content": "先选娱乐陪玩、技术陪玩或护航。付款前请确认服务内容、总价、计时方式或目标。已经确认的订单按原约定履行，已承诺的保障继续有效。",
+      "kind": "ORDER_RULES",
+      "parent": null,
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/通用下单须知.md",
+        "section": "通用下单须知",
+        "sha256": "dca4118a159b92536c2c8a5f9460057ab9e8e60707ab4e1b813230c0dfc35760"
+      }
+    },
+    {
+      "code": "shenglang-delta",
+      "title": "三角洲下单须知",
+      "content": "先选端游或手游，再选机密或绝密。端游绝密新护航单按档位核对固定物资、次数或玩法任务，其他难度和已购订单看各自的约定。陪玩按有效时长或局数计算。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-general",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/三角洲下单须知.md",
+        "section": "三角洲下单须知",
+        "sha256": "81906962e245f8ecef7a2f7c10f5a94c8b5a2b98b84b120982dae210a4877d95"
+      }
+    },
+    {
+      "code": "shenglang-guard",
+      "title": "护航须知",
+      "content": "陪玩护送老板撤离。下单前先确认买的是累计物资、指定次数，还是物资加任务，再核对房卡、装备和撤离失败时怎么补。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-delta",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/护航单/护航须知.md",
+        "section": "买到什么",
+        "sha256": "62e0e069461dbf989512daa5dfe20260f2a17359ecb13dc0a90c5f8d86cbeb50"
+      }
+    },
+    {
+      "code": "shenglang-trial",
+      "title": "体验单须知",
+      "content": "体验单只累计老板实际收到的合格物资，打满所选档位的保底就完成。先选游戏端、难度、地图和人员组合，再查对应价格。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-guard",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/护航单/体验单/体验单须知.md",
+        "section": "买到什么",
+        "sha256": "a905fbbc5ff3a5775dfff613d8ab64c10eb453fcb648bed9df60dcabc3110684"
+      }
+    },
+    {
+      "code": "shenglang-regular",
+      "title": "常规单须知",
+      "content": "常规护航按所选档位的固定目标结单。买了物资和任务两项目标的，两项都要完成。缺哪项，就在原单免费补哪项。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-guard",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/护航单/常规单/常规单须知.md",
+        "section": "买到什么",
+        "sha256": "bfc898516be574cfada1cdbc37e9f758cb0327c0899208f05591608691ee54ab"
+      }
+    },
+    {
+      "code": "shenglang-fun",
+      "title": "趣味单须知",
+      "content": "趣味单要分别确认实收物资和娱乐任务。端游绝密新单的固定保底不随胜负、掉落或当局失误改变。任务有上限的，达到上限就停止追加，老板可选继续玩或全额退款。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-guard",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/护航单/趣味单/趣味单须知.md",
+        "section": "买到什么",
+        "sha256": "2d8ce31f18cfc0701e84d8483a4a2f4a50ea4a423e4ed19eb5d4c59062d3e324"
+      }
+    },
+    {
+      "code": "shenglang-companion",
+      "title": "陪玩须知",
+      "content": "娱乐陪玩按有效时长或局数陪你玩，不保证输赢。技术陪玩分主物资和主猛攻，前者看实际收到的合格物资，后者看有效击败数。",
+      "kind": "ORDER_RULES",
+      "parent": "shenglang-delta",
+      "is_active": false,
+      "source": {
+        "path": "10_客户服务/三角洲行动/陪玩单/陪玩须知.md",
+        "section": "陪玩须知",
+        "sha256": "f2892138ecb603d674cb2a6cb84b5183efe76fa849f190ac53b029877d02e5c7"
+      }
+    }
+  ],
+  "gameplays": [
+    {
+      "code": "shenglang-df-1d0113c8c183",
+      "name": "体验单",
+      "subtitle": "选好地图和档位后，陪玩护送老板撤离。只累计老板实际拿到的合格物资，打够所选档位的保底就完成。",
+      "category": "体验单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/体验单/体验单.md",
+        "section": "体验单",
+        "sha256": "d09d8d8173891b821e86490d753aa51c7b9a4779c91b53fa1e4acec32ec35b4a"
+      },
+      "notice": "shenglang-trial",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-8973f9c68df2",
+      "name": "单局物资护航单",
+      "subtitle": "端游绝密新单可以跨局累计物资。其他档位如果约定了单局目标，要在同一局成功撤离并带够指定物资才记一次。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/单局物资护航单.md",
+        "section": "单局物资护航单",
+        "sha256": "d9923aea0ba8325fff04532d0f51c00d8492c1d73dbfdc4b151d72380193ca1b"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-sl-museum-curator",
+      "name": "博物馆馆长护航单",
+      "subtitle": "可以走博物馆路线，按约定带齐房卡。端游绝密新单看实收物资，含开卡任务的原单还要核对开卡次数。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/博物馆馆长护航单.md",
+        "section": "博物馆馆长护航单",
+        "sha256": "6801307bc68b2bc4892bba8a0e3be16321e7be2c9a0cba26413a3b40f0be3f8c"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-66bfd1a428ec",
+      "name": "嘉豪物资护航单",
+      "subtitle": "端游绝密新单可以提前说好打法，结单看实际收到的合格物资。买了技术路线的原单还要核对约定的清图或击败要求。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/嘉豪物资护航单.md",
+        "section": "嘉豪物资护航单",
+        "sha256": "08b4d31ae22e06567f8e3a60e7a12349bfa5f98decc9eec5fec10486149681ea"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-7a14cf033251",
+      "name": "塔主大人单",
+      "subtitle": "可以走塔区和博物馆路线。端游绝密新单按固定物资结单，不要求开门或搜索达到指定次数。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/塔主大人单.md",
+        "section": "塔主大人单",
+        "sha256": "7434753890bf6583a47744971a3ac82c33fc815e394a7233a8143ff9d9e38504"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-sl-bakshi-treasures",
+      "name": "巴克什四珍寻宝护航单",
+      "subtitle": "在巴克什塔区和博物馆寻宝。端游绝密新单按固定物资结单，找到几件珍品都不改变保底。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/巴克什四珍寻宝护航单.md",
+        "section": "巴克什四珍寻宝护航单",
+        "sha256": "4e9eec934601f859df00c98c70beab2a0f13e94ba6457991c4b81b173dbcdbd9"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-2ded4c0b4c1b",
+      "name": "常规沙保单",
+      "subtitle": "想搜沙色保险可以提前说。端游绝密新单按约定物资结单，买了搜索次数的档位另看计次规则。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/常规沙保单.md",
+        "section": "常规沙保单",
+        "sha256": "88c9719e6b9b489a84e173c71d22fb9a1a1080181459f059b3a68f34acd5563e"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-266f3b707abb",
+      "name": "沙保连连看",
+      "subtitle": "这一局要同时满足搜索、撤离和带出物资的要求才记一次。累计档可以分开完成，连续档要连着达标。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/沙保连连看.md",
+        "section": "沙保连连看",
+        "sha256": "fc788a3e7356d09996cb9f5c4194236e1eda24530e93b858c9fc8dca589dbedf"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-e20fd6eb5954",
+      "name": "物资银行护航单",
+      "subtitle": "端游绝密新单还缺多少物资，就在原单补多少。多打几局不会自动加仓或翻倍。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/物资银行护航单.md",
+        "section": "物资银行护航单",
+        "sha256": "cb9a96e46b6b0821516384d2e45c95271319977cae03c5ca8b7e1f709abcaf08"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-ca13f8de00fb",
+      "name": "累计撤离护航单",
+      "subtitle": "端游绝密新单看整单物资。买了撤离次数的档位，要核对每局成功撤离后实际带出的有效物资。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/累计撤离护航单.md",
+        "section": "累计撤离护航单",
+        "sha256": "35a9cb02748b62d6f92ad0cf66f6bfd58d719b3953afa52918df07d2cb36c852"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-0dbb5ffd14f6",
+      "name": "累计物资单",
+      "subtitle": "可以定图，也可以在所选范围内换图。每局实际拿到的合格物资都能累计，打够整单目标就完成。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/累计物资单.md",
+        "section": "累计物资单",
+        "sha256": "97ed2103f71ecd6fef879f7543331bf38db07fdb8203d6a3e271c67036e9689c"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-47af6b8bba7e",
+      "name": "超额累计护航单",
+      "subtitle": "端游绝密新单从第一笔有效物资开始累计。约定只算超额的档位，每局要先减去对应地图的起算额。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/超额累计护航单.md",
+        "section": "超额累计护航单",
+        "sha256": "4c3b2e778c8c5373d66ade46fb98bcb6240586542ea234c0858dabdb76f9f62a"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-f8f20d2a74fa",
+      "name": "限时清图护航单",
+      "subtitle": "端游绝密新单走航天路线，结单看整单物资。含限时清图任务的订单，另看清图用时和撤离结果。",
+      "category": "常规单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/常规单/限时清图护航单.md",
+        "section": "限时清图护航单",
+        "sha256": "f45fa80976498d86181797d7981e29ba7d914850d470e31b1d4da949fe6b9ccb"
+      },
+      "notice": "shenglang-regular",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-8289326d0531",
+      "name": "一命通关",
+      "subtitle": "暂不接新单，已购按原约。端游绝密新版要依次通过六关，第四关是绝密超临界 AZ3。没过就留在本关重试，通关后还要补齐整单物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/一命通关.md",
+        "section": "一命通关",
+        "sha256": "f1466ed89486b98ead02ad29882979ade2c151f4a73e8b99846072dde167447f"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-03925177e8f1",
+      "name": "不服单挑",
+      "subtitle": "暂不接新单，已购按原约。端游绝密新版可以从两名陪玩中选一位单挑，七局四胜。单挑结束后继续护航，打满固定物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/不服单挑.md",
+        "section": "不服单挑",
+        "sha256": "5e9c3cbb3356601518779b29e51310601ccabe8276aef8dd85a02b0dd32188e3"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-c3a9c5db24b9",
+      "name": "九九归一",
+      "subtitle": "暂不接新单，已购按原约。端游绝密新版开局先选一种小金，成功撤离后累计带出同款 9 个。还要打满基础物资才能结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/九九归一.md",
+        "section": "九九归一",
+        "sha256": "d911a0e3d7588b9032403786bbea44fcaeec443be860d762e8d9ac563438bc55"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-70bf5b5c342f",
+      "name": "你的护不行-左轮版",
+      "subtitle": "暂不接新单，已购按原约。端游绝密新版每局成功撤离后，取带出的左轮中价值最高的三把计分。积分和基础物资都要达标。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/你的护不行-左轮版.md",
+        "section": "你的护不行-左轮版",
+        "sha256": "f76b13adc09e60658c4f1759ff689b647ac65ff08d3e5a8ae3ed60786bd19ab2"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-f61b1100cf92",
+      "name": "你的护不行-枪械版",
+      "subtitle": "暂不接新单，已购按原约。按套餐收集指定型号的枪，枪价要扣掉子弹再看是否达标。枪数和基础物资都要打够。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/你的护不行-枪械版.md",
+        "section": "你的护不行-枪械版",
+        "sha256": "47fca1dae04c4aedffd27311c2a05a086654699e8752bef9e51c2666ee2dd849"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-c017a0bc0d35",
+      "name": "你的护不行-狗牌版",
+      "subtitle": "暂不接新单，已购按原约。看狗牌对应的装备价值算分。先核对击杀和撤离结果，再分别看狗牌积分和基础物资是否达标。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/你的护不行-狗牌版.md",
+        "section": "你的护不行-狗牌版",
+        "sha256": "264e75b0de338402a0652e4e0b7a1cd8bfecc1c040245b5bd266252ff524a25a"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-82d507188401",
+      "name": "利滚利",
+      "subtitle": "暂不接新单，已购按原约。按轮次收集金色和红色物品，每轮结束核对格数和物资。端游绝密新版最多六轮，仍有缺口就在原单免费补足。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/利滚利.md",
+        "section": "利滚利",
+        "sha256": "3f51b8c6100a3ca83d3bf3b534fd3a1dabcc8448f18a6322457aaf7aafceebbb"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-83a52d54fa8a",
+      "name": "剩饭单",
+      "subtitle": "暂不接新单，已购按原约。老板先拿需要的物资，陪玩再收剩下的。只把符合套餐要求、陪玩实际拿到的部分记入任务。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/剩饭单.md",
+        "section": "剩饭单",
+        "sha256": "a4eefd9d417e5151f20d0190f6280f49c09774e52ec8ce2a5410e01861e00e73"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-7ac4292917d3",
+      "name": "变废为宝",
+      "subtitle": "暂不接新单，已购按原约。先去普通大坝装包，撤离后称重。装备重量不算废品净重，后续按每局表现计算还要减多少负重。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/变废为宝.md",
+        "section": "变废为宝",
+        "sha256": "1ee50ef9e9f794cb7435a1e626fe01fd85e73cc188df15ca2be1525898a52cab"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-f6e8765356a2",
+      "name": "听令开火",
+      "subtitle": "暂不接新单，已购按原约。端游绝密两项挑战档 448 元。指定一名陪玩，六选二，各挑战一次。无论成败都交 1388w，另补应补物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/听令开火.md",
+        "section": "听令开火",
+        "sha256": "31cfba229c1b85979848e39b988d3c929d8c2ae0caeca4799ea642b9d12312e6"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-xingan-gun-hunt",
+      "name": "寻枪令",
+      "subtitle": "暂不接新单，已购按原约。收集所选数量的不同枪械，成功撤离带出才记数。枪械和物资都要打够，整单不限一小时。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/寻枪令.md",
+        "section": "寻枪令",
+        "sha256": "81906fb29ec4ef8526c8c3da9ad51cbd44481825c953a854cde1abc29ad0078c"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-2b708729e53e",
+      "name": "小小巨人-清图版",
+      "subtitle": "暂不接新单，已购按原约。在端游航天按清图用时和表现扣血。血量扣到零、基础物资也打满才结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/小小巨人-清图版.md",
+        "section": "小小巨人-清图版",
+        "sha256": "1f094ec1b7ebce2bb573ea51088e37ca80001bb39a11603ad601fd6724275030"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-cefd6421e712",
+      "name": "小小巨人-物资版",
+      "subtitle": "暂不接新单，已购按原约。看每局带出的物资能扣多少血。端游绝密新版正常撤离时，只按该局达到的最高一档扣一次。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/小小巨人-物资版.md",
+        "section": "小小巨人-物资版",
+        "sha256": "ea5ccdef54bd34fe8ac9a453e99dcdb99c0f72c88d8623924855bdd120f0661a"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-e428ba08c58f",
+      "name": "我不是药神",
+      "subtitle": "暂不接新单，已购按原约。成功撤离后，把老板和陪玩带出的无队标血药按剩余耐久相加。用掉的部分不计入任务。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/我不是药神.md",
+        "section": "我不是药神",
+        "sha256": "6c043233078ffb311e94349538d1669e05292e6f7ec124628f9ebb8da7dae049"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-d59a45fe36c8",
+      "name": "我要上大学",
+      "subtitle": "暂不接新单，已购按原约。先选院校，再按任务攒学分。同一局的物资、击败和指定物品都达标才得分，基础物资另外算。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/我要上大学.md",
+        "section": "我要上大学",
+        "sha256": "68e82404999873d927843e7a113f808a577594198c6ef04657ab4400fde83394"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-eca9c65c524d",
+      "name": "打空100M",
+      "subtitle": "暂不接新单，已购按原约。两名陪玩各承担一半消耗。当前新单只列端游机密 5000w 档，消耗额度和老板实际收到的物资分开算。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/打空100M.md",
+        "section": "打空100M",
+        "sha256": "a152cab22dbe295b1c70aa4b600638529dc48d34ea6cfc3be497e9239d4a6cb5"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-ca77adcaf457",
+      "name": "拔萝卜",
+      "subtitle": "暂不接新单，已购按原约。除了收齐萝卜、打满物资，每次怒气满八点还要带老板在机密航天成功撤离一局。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/拔萝卜.md",
+        "section": "拔萝卜",
+        "sha256": "38f4e4deb5f27822912b0a4d8d9ed15034b479da5eb14545a924ede135143808"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-2c398de8c46c",
+      "name": "撬开BOSS的保险柜",
+      "subtitle": "暂不接新单，已购按原约。同一局完成保险柜任务并成功撤离，带出物资还要超过 800w。刚好 800w 不算，每局最多记一次。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/撬开BOSS的保险柜.md",
+        "section": "撬开BOSS的保险柜",
+        "sha256": "6e26e16da8ec30ff5c0b4b5351d0b99573677685cb6dcf52c397c82a194190e5"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-0c88a63a5f10",
+      "name": "杀人如麻",
+      "subtitle": "暂不接新单，已购按原约。只统计规定时间内的有效击败。老板还要成功撤离，带出的物资达到对应难度的要求，这局才算数。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/杀人如麻.md",
+        "section": "杀人如麻",
+        "sha256": "5eb54102be66f0807b05bdca17145a1b8e05eca4bc7b8062c77afe52cf0d87af"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-c0a0987aa205",
+      "name": "止痛药大王",
+      "subtitle": "暂不接新单，已购按原约。收集干员盒子里的 DVE 止痛药，成功撤离后按剩余颗数算。老板和陪玩带出的合在一起记。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/止痛药大王.md",
+        "section": "止痛药大王",
+        "sha256": "32a6616c55d8bdecf5f33f2d749da38d9d2a439b8bf24e403952b0f8fb952b4d"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-8f8f2041c05b",
+      "name": "法外狂徒",
+      "subtitle": "暂不接新单，已购按原约。老板和陪玩的有效击败都算。目标会随对局变化，击败数达到调整后的目标、物资也打满才结单。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/法外狂徒.md",
+        "section": "法外狂徒",
+        "sha256": "e137b4005fb6553cf91989ef2f68249b198c82fde14f7f0b04f731db76e71437"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-050291f3bdfc",
+      "name": "熬鹰单",
+      "subtitle": "暂不接新单，已购按原约。这单可以分段预约地图探索，休息时间不计费。时长给够后物资还差，就另约时间在原单补齐。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/熬鹰单.md",
+        "section": "熬鹰单",
+        "sha256": "f544db3b6874239d02956180fe3ffc4994f756680691c76f8e2f92e06ee709fb"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-1488c6f15409",
+      "name": "环太平洋",
+      "subtitle": "暂不接新单，已购按原约。从不同出生点出发，成功撤离并带够物资才解锁该点。重复的点只算一次，基础物资也要打满。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/环太平洋.md",
+        "section": "环太平洋",
+        "sha256": "aed7b1f72638943c54930e1ec430e0f20c824b049825d94d5b2509a030842f19"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-667941c4ae06",
+      "name": "盲盒猜猜乐",
+      "subtitle": "暂不接新单，已购按原约。按航天当局出生点做任务。同一局完成任务、成功撤离且实收达标才记一盒，重复的出生点也能再做。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/盲盒猜猜乐.md",
+        "section": "盲盒猜猜乐",
+        "sha256": "9929cddac1fe4a3af2dcb634f72eca563d945af9b1e0e4a2587f82c2d854705e"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-a7eb45b1aff7",
+      "name": "童趣跳房子",
+      "subtitle": "暂不接新单，已购按原约。选好路线后从下往上逐格挑战。双格的两项任务要在同一局完成，走完全程还要打满基础物资。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/童趣跳房子.md",
+        "section": "童趣跳房子",
+        "sha256": "4800db0b773bfca0448dc2962d9efa6fdb258f6e6102d19d99397042e38c30cd"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-bce3978499b5",
+      "name": "血包兑保底",
+      "subtitle": "暂不接新单，已购按原约。两名陪玩按各自的血包用量换算任务进度。血包进度、老板实收的物资和应补项目都要核对。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/血包兑保底.md",
+        "section": "血包兑保底",
+        "sha256": "b67141601046427e3eb68d7b495ad47d9a10ccb707ad43acfaede8debe6d1b25"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-7fe024120375",
+      "name": "赛龙舟",
+      "subtitle": "暂不接新单，已购按原约。按双方累计的距离看谁先到终点。撤离失败时双方击败都不加距离，老板安全箱带出的红色物品另算。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/赛龙舟.md",
+        "section": "赛龙舟",
+        "sha256": "c9992890cb86537e020e71ddadb72d17b546daf8bb5beb62c4ed34cad0c6a216"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-your-treat",
+      "name": "这局你买单",
+      "subtitle": "暂不接新单，已购按原约。先核对这局实际带出的物资，再看所选卡房有没有出红。出红会影响任务进度，拿到的物资仍归老板。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/这局你买单.md",
+        "section": "这局你买单",
+        "sha256": "9caf691bc9f200a651c1a248875aa79deb16f4fc5664f49dfc6a4ce9366717ca"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-2ac70ae66dbe",
+      "name": "金弹收集者",
+      "subtitle": "暂不接新单，已购按原约。按难度收集指定子弹，数量和基础物资都要达标。端游符合条件的撤离可以抵扣部分子弹。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/金弹收集者.md",
+        "section": "金弹收集者",
+        "sha256": "7e7bb8ea4fa3414f57016d61564a2e702fa162a3d180afd6992fb9a286aa80aa"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-dd28efee8af5",
+      "name": "黄金矿工-常规版",
+      "subtitle": "暂不接新单，已购按原约。成功撤离后，按带出的金色和红色物品占用的格数累计。一格只算一次，失败局不加格数。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/黄金矿工-常规版.md",
+        "section": "黄金矿工-常规版",
+        "sha256": "9d4fd35c22736f35b304dbb1536a88148a71888027690da1c883498edd20a01d"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-9aba78a8117a",
+      "name": "黑洞遨游",
+      "subtitle": "暂不接新单，已购按原约。开局前把选好的黑洞出生点私信给客服。从其他点出生，成功撤离并达到收益门槛才记有效次数。",
+      "category": "趣味单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/护航单/趣味单/黑洞遨游.md",
+        "section": "黑洞遨游",
+        "sha256": "0ba112bb5012f389c7ae243d6d2d6a3229647e1309c9c8ba88ffc11ff1228078"
+      },
+      "notice": "shenglang-fun",
+      "source_status": "current",
+      "availability": "仅核原单",
+      "is_active": false
+    },
+    {
+      "code": "shenglang-df-sl-companion",
+      "name": "陪玩单",
+      "subtitle": "先选单陪或双陪。娱乐陪玩按有效时长或局数服务，技术陪玩按约好的物资或击败目标核对。",
+      "category": "陪玩单",
+      "source": {
+        "path": "20_产品与交付/三角洲行动/陪玩单/陪玩单.md",
+        "section": "陪玩单",
+        "sha256": "9e1188774e1947112bc3822c7ed2e340daf665446bfc2d9e8fc2c82774760ec4"
+      },
+      "notice": "shenglang-companion",
+      "source_status": "current",
+      "availability": "按档核对",
+      "is_active": false
+    }
+  ],
+  "aftersale_only": []
+}
